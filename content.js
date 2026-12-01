@@ -7,7 +7,7 @@ const publications = [
     "author": "Soumya Sharma",
     "date": "25 October 2026",
     "readTime": "3 min read",
-    "image": "women-city.webp",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/63/Women_Only_car_%285847634172%29.jpg",
     "description": "Gender, safety and the restrictions we have learned to call protection",
     "body": [
       "A woman deciding whether to take an evening walk should not have to calculate which roads are safe, what time she must return or whether her clothes will invite comment. Yet for many women, ordinary choices are still treated as risks to be managed. A visit to a neighbourhood park, a walk home from work or a few minutes on the terrace can become the subject of family instructions and public scrutiny. The restrictions are often presented as concern for her safety. The effect, however, is to reduce her freedom.",
@@ -30,7 +30,7 @@ const publications = [
     "author": "Soumya Sharma",
     "date": "25 October 2026",
     "readTime": "3 min read",
-    "image": "student-dissent.webp",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/JNU_Protest_at_MHRD_Office_-_1.jpg",
     "description": "The case for reform, peaceful dissent and political consistency",
     "body": [
       "A student protest can begin with a straightforward demand: fair examinations, accountable institutions or a better education system. Such demands matter because students live with the consequences of administrative failures for years. A delayed recruitment cycle can disrupt plans for work; an examination irregularity can destroy trust in a process that claims to reward effort. Dissent gives those concerns a public voice when formal channels have failed to respond.",
@@ -54,7 +54,7 @@ const publications = [
     "author": "Soumya Sharma",
     "date": "25 October 2026",
     "readTime": "3 min read",
-    "image": "human-solidarity.webp",
+    "image": "https://images.unsplash.com/photo-1776719320534-0da6d544480a",
     "description": "Why concern for minorities must cross borders and political loyalties",
     "body": [
       "Public outrage can travel astonishing distances. A video from another country may provoke marches, statements and urgent calls for justice. Yet violence or intimidation closer to home, or across a neighbouring border, can receive far less attention. The unevenness raises an uncomfortable question: do we defend human rights as a principle, or do we defend them most loudly when the victims fit a cause we already support?",
@@ -79,7 +79,7 @@ const publications = [
   "author": "Somya Sharma",
   "date": "1 December 2026",
   "readTime": "5 min read",
-  "image": "mandala-pink.svg",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Afghan_women_in_Kabul.jpg",
   "description": "On Afghan women, the politics of naming, and the denial of personhood.",
   "body": [
     "I was wearing a sleeveless top when I became conscious of the discomfort of some men around me. It was as though an ordinary choice about my clothing had crossed an invisible boundary—as though a woman’s uncovered shoulders were an offence that required explanation. In that moment, my thoughts travelled to Afghan women whose choices, movement and public presence are subject to far more severe restrictions. The contrast was difficult to bear. What I experienced as social disapproval, they may experience as a system that seeks to govern almost every aspect of their lives.",
@@ -104,7 +104,7 @@ const publications = [
     "author": "Nitesh Kumar Yadav",
     "date": "2 October 2026",
     "readTime": "Preprint · 23 pages",
-    "image": "student-dissent.webp",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Students_from_All_Over_India_protesting_against_2026_NEET_UG_paper_leak_place_Jantar_Mantar_on_20_July_2026_ahead_of_Parliament_March_30.jpg",
     "description": "A qualitative documentary case study of how the Cockroach Janta Party connected platform visibility, street protest and the recirculation of protest material in India.",
     "body": [
       "This paper examines how the Cockroach Janta Party connected digital communication with street protest in India between May and July 2026. It draws on nineteen public documentary records and a separately identified retrospective account of the author’s participation.",
