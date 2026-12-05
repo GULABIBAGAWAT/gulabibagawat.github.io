@@ -16,17 +16,16 @@
 @media(max-width:600px){.wrap{width:calc(100% - 30px)}.mast{grid-template-columns:1fr auto;min-height:72px}.brand{grid-column:1}.brand img{width:38px;height:38px}.brand-tag{font-size:8px}.head-right{grid-column:2;grid-row:1}.head-link{display:none}.menu-btn{padding:8px}.hero{padding-top:24px}.lead h1{font-size:34px}.deck{font-size:16px}.side-story{grid-template-columns:1fr 88px}.side-story img{width:88px;height:82px}.archive-grid{grid-template-columns:1fr}.research-card{grid-template-columns:110px 1fr}.research-card img{min-height:180px}.research-copy{padding:12px}.research-copy h3{font-size:16px}.contribute-card{padding:24px}.footer-grid{grid-template-columns:1fr}.section-head{align-items:start}.search{width:100%}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 </style>
-<link rel="stylesheet" href="gulabi-visuals.css?v=3">
 </head>
 <body>
 <div class="ticker"><div class="wrap"><span><b>✳</b> MANY VOICES. ONE PINK REBELLION.</span><span>POLITICS THROUGH A FEMINIST LENS — EST. 2026</span><span><b>✳</b> POLITICAL THEORY · PUBLIC POLICY · GEOPOLITICS · RESISTANCE · CULTURE</span></div></div>
 <header class="site-head">
  <div class="wrap mast">
   <button class="menu-btn" id="menuToggle" aria-expanded="false">☰ &nbsp; MENU</button>
-  <a class="brand" href="index.html" aria-label="Gulabi Bagawat home"><img src="assets/gulabi/01-brand-emblem.webp" alt=""><span><span class="brand-name">GULABI BAGAWAT</span><small class="brand-tag">POLITICS THROUGH A FEMINIST LENS</small></span></a>
-  <div class="head-right"><a class="head-link" href="about.html#vision">Our vision</a><a class="head-link" href="disciplines.html">Disciplines</a><a class="pink-btn" href="#contribute">Write for us ↗</a></div>
+  <a class="brand" href="index.html" aria-label="Gulabi Bagawat home"><img src="mandala-pink.svg" alt=""><span><span class="brand-name">GULABI BAGAWAT</span><small class="brand-tag">POLITICS THROUGH A FEMINIST LENS</small></span></a>
+  <div class="head-right"><a class="head-link" href="about.html">Our vision</a><a class="head-link" href="disciplines.html">Disciplines</a><a class="pink-btn" href="#contribute">Write for us ↗</a></div>
  </div>
- <nav class="mobile-nav wrap" id="mobileNav"><a href="index.html">Home</a><a href="articles.html">Archive</a><a href="disciplines.html">Disciplines</a><a href="about.html#vision">Our vision</a><a href="#contributors">Contributors</a><a href="#contribute">Contribute</a></nav>
+ <nav class="mobile-nav wrap" id="mobileNav"><a href="index.html">Home</a><a href="articles.html">Archive</a><a href="disciplines.html">Disciplines</a><a href="about.html">Our vision</a><a href="#contributors">Contributors</a><a href="#contribute">Contribute</a></nav>
  <nav class="category-nav"><div class="wrap category-inner" id="topFilters"><button class="chip active" data-filter="ALL">All stories</button><button class="chip" data-filter="POLITICS">Politics</button><button class="chip" data-filter="POLICY">Public policy</button><button class="chip" data-filter="GEOPOLITICS">Geopolitics</button><button class="chip" data-filter="SOCIETY">Gender & society</button><button class="chip" data-filter="RESEARCH PAPERS">Research papers</button></div></nav>
 </header>
 <main id="home">
@@ -34,7 +33,7 @@
  <div class="section-kicker"><span class="eyebrow">✳ THE EDITOR'S DESK / LATEST DISPATCHES</span><span class="eyebrow">INDEPENDENT · FEMINIST · INTERDISCIPLINARY</span></div>
  <div class="hero-grid"><div id="leadStory"></div><div class="side-stories"><div class="side-title">✳ FEATURED ESSAYS & PAPERS</div><div id="sideStories"></div></div></div>
 </section>
-<section class="manifesto"><div class="wrap manifesto-grid"><div><span class="eyebrow">THE GULABI PERSPECTIVE</span><h2>Politics is not a distant spectacle. It shapes the everyday.</h2><p>Gulabi Bagawat is an independent platform for rigorous but accessible political inquiry. We believe compelling ideas can come from emerging scholars, young writers and engaged citizens—not only established institutions. Our feminist lens asks who holds power, whose knowledge counts and which voices are left outside the room.</p><a class="pink-btn" style="background:var(--yellow);color:var(--ink)" href="about.html#vision">Read our vision ↗</a></div><blockquote class="pullquote">“Many voices. One pink rebellion.”<br><small style="font:10px var(--mono);letter-spacing:.12em">GULABI BAGAWAT / EST. 2026</small></blockquote></div></section>
+<section class="manifesto"><div class="wrap manifesto-grid"><div><span class="eyebrow">THE GULABI PERSPECTIVE</span><h2>Politics is not a distant spectacle. It shapes the everyday.</h2><p>Gulabi Bagawat is an independent platform for rigorous but accessible political inquiry. We believe compelling ideas can come from emerging scholars, young writers and engaged citizens—not only established institutions. Our feminist lens asks who holds power, whose knowledge counts and which voices are left outside the room.</p><a class="pink-btn" style="background:var(--yellow);color:var(--ink)" href="about.html">Read our vision ↗</a></div><blockquote class="pullquote">“Many voices. One pink rebellion.”<br><small style="font:10px var(--mono);letter-spacing:.12em">GULABI BAGAWAT / EST. 2026</small></blockquote></div></section>
 <section class="research"><div class="wrap"><div class="section-head"><div><span class="eyebrow">02 / RESEARCH & DOCUMENTATION</span><h2>Ideas backed by inquiry.</h2></div><a class="outline-btn" href="articles.html">Explore the archive ↗</a></div><div class="research-grid" id="researchGrid"></div></div></section>
 <section class="archive wrap" id="discover"><div class="section-head"><div><span class="eyebrow">03 / THE READING ROOM</span><h2>Explore all perspectives.</h2></div><span class="eyebrow" id="resultCount"></span></div><div class="archive-tools"><div class="filters" id="archiveFilters"><button class="chip active" data-filter="ALL">All</button><button class="chip" data-filter="POLITICS">Politics</button><button class="chip" data-filter="POLICY">Policy</button><button class="chip" data-filter="GEOPOLITICS">Geopolitics</button><button class="chip" data-filter="SOCIETY">Gender & society</button><button class="chip" data-filter="RESEARCH PAPERS">Research papers</button></div><input class="search" id="searchInput" type="search" placeholder="Search titles, authors or topics…" aria-label="Search articles"></div><div class="archive-grid" id="archiveGrid"></div></section>
 <section class="contributors" id="contributors"><div class="wrap"><div class="section-head"><div><span class="eyebrow">04 / THE PEOPLE BEHIND THE IDEAS</span><h2>Founding contributors.</h2></div><p class="meta">An emerging collective of curious minds.</p></div><div class="contributors-grid">
@@ -45,8 +44,8 @@
 <section class="contribute" id="contribute"><div class="wrap contribute-card"><div><span class="eyebrow">WRITE FOR GULABI BAGAWAT</span><h2>Your words.<br><em>Our next conversation.</em></h2><p>Have an article, essay, research paper or case study that aligns with our values of feminism, equality, dignity and thoughtful inquiry? Send your writing with your name and a short introduction for editorial consideration.</p></div><div><a class="pink-btn" href="mailto:bobbyyadav9621@gmail.com?subject=Submission%20to%20Gulabi%20Bagawat&body=Hello%20Gulabi%20Bagawat%2C%0A%0AI%20would%20like%20to%20submit%20my%20writing%20for%20editorial%20consideration.%0A%0ATitle%3A%0AAuthor%3A%0AShort%20introduction%3A%0A%0AThank%20you.">Submit your writing ↗</a><p class="meta" style="margin-top:16px">bobbyyadav9621@gmail.com</p></div></div></section>
 </main>
 <section class="reader wrap" id="reader" aria-live="polite"><div class="reader-top"><button class="outline-btn" id="backHome">← Back to homepage</button><span class="eyebrow">GULABI BAGAWAT / READING ROOM</span></div><div id="readerContent"></div></section>
-<footer class="site-footer"><div class="wrap"><div class="footer-grid"><div><div class="brand-name">GULABI BAGAWAT</div><p style="max-width:36ch;color:#bbb">A feminist journal of ideas. Politics, power and the courage to question.</p><span class="eyebrow" style="color:var(--yellow)">MANY VOICES. ONE PINK REBELLION.</span></div><div><h4>EXPLORE</h4><div class="footer-links"><a href="#discover">Latest stories</a><a href="articles.html">Full archive</a><a href="disciplines.html">Disciplines</a></div></div><div><h4>ABOUT & CONTACT</h4><div class="footer-links"><a href="about.html#vision">Our manifesto</a><a href="#contributors">Founding contributors</a><a href="mailto:bobbyyadav9621@gmail.com">Contact / contribute</a></div></div></div><div class="footer-bottom"><span>© 2026 GULABI BAGAWAT. ALL RIGHTS RESERVED.</span><span>BUILT FOR THE INQUISITIVE MIND ✳</span></div></div></footer>
-<script src="content.js?v=5"></script>
+<footer class="site-footer"><div class="wrap"><div class="footer-grid"><div><div class="brand-name">GULABI BAGAWAT</div><p style="max-width:36ch;color:#bbb">A feminist journal of ideas. Politics, power and the courage to question.</p><span class="eyebrow" style="color:var(--yellow)">MANY VOICES. ONE PINK REBELLION.</span></div><div><h4>EXPLORE</h4><div class="footer-links"><a href="#discover">Latest stories</a><a href="articles.html">Full archive</a><a href="disciplines.html">Disciplines</a></div></div><div><h4>ABOUT & CONTACT</h4><div class="footer-links"><a href="about.html">Our manifesto</a><a href="#contributors">Founding contributors</a><a href="mailto:bobbyyadav9621@gmail.com">Contact / contribute</a></div></div></div><div class="footer-bottom"><span>© 2026 GULABI BAGAWAT. ALL RIGHTS RESERVED.</span><span>BUILT FOR THE INQUISITIVE MIND ✳</span></div></div></footer>
+<script src="content.js?v=4"></script>
 <script>
 (() => {
  const extras = [{
@@ -55,7 +54,7 @@
   category:"POLICY",type:"Research Paper",author:"Nitesh Kumar Yadav",
   date:"10 November 2026",readTime:"11 min read",
   description:"An institutional case study of Buxar Assembly Constituency No. 200 against Bihar’s 2025 Special Intensive Revision (SIR).",
-  image:"assets/gulabi/13-gulabi-art-atlas.webp",href:"",pdf:"",
+  image:"mandala-pink.svg",href:"",pdf:"",
   body:[
    "Work and Residence Coming Apart",
    "For millions of internal and circular migrants across India, work happens in cycles: leaving a village or town for months in Delhi, Punjab, Maharashtra, or Gujarat while keeping a household, family, land, and social attachments rooted at home. Electoral institutions built around fixed territorial constituencies struggle with this rhythm—creating what this paper terms ‘Citizenship on the Move.’",
@@ -77,13 +76,13 @@
  };
  const items = (window.publications || (typeof publications !== "undefined" ? publications : [])).map(p => ({
   id:String(p.id),title:p.title,category:categoryFor(p),type:p.type,author:p.author,
-  date:p.date,readTime:p.readTime,description:p.description||"",image:p.image||"assets/gulabi/01-brand-emblem.webp",
+  date:p.date,readTime:p.readTime,description:p.description||"",image:p.image||"mandala-pink.svg",
   href:p.href||"",pdf:p.pdf||"",body:p.body||[]
  }));
  const all = [...items,...extras];
  const $ = s => document.querySelector(s);
  const esc = s => String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
- const img = p => p.image || "assets/gulabi/01-brand-emblem.webp";
+ const img = p => p.image || "mandala-pink.svg";
  const label = p => p.category==="RESEARCH PAPERS"?"RESEARCH PAPER":p.category;
  const tagClass = p => p.category==="RESEARCH PAPERS"?"tag research":p.category==="POLICY"?"tag policy":"tag";
  function card(p){return '<a class="archive-card" href="#read/'+encodeURIComponent(p.id)+'" data-id="'+esc(p.id)+'"><div><img src="'+esc(img(p))+'" alt="" loading="lazy"><span class="'+tagClass(p)+'">'+esc(label(p))+'</span><h3>'+esc(p.title)+'</h3><p>'+esc(p.description)+'</p></div><div class="meta">BY <strong>'+esc(p.author)+'</strong> · '+esc(p.readTime)+'</div></a>'}
@@ -119,6 +118,5 @@
  if(location.hash.startsWith("#read/")){const m=location.hash.match(/^#read\/(.+)$/);if(m)openReader(decodeURIComponent(m[1]))}
 })();
 </script>
-<script src="gulabi-visuals.js?v=3"></script>
 </body>
 </html>
