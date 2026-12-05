@@ -110,7 +110,7 @@
   $("#readerContent").innerHTML='<span class="'+tagClass(p)+'">'+esc(label(p))+'</span><h1>'+esc(p.title)+'</h1><p class="reader-deck">'+esc(p.description)+'</p><div class="meta">BY <strong>'+esc(p.author)+'</strong> · '+esc(p.date)+' · '+esc(p.readTime)+'</div><div class="reader-actions">'+links+'</div><img class="reader-cover" src="'+esc(img(p))+'" alt=""><article class="reader-body">'+paras+'</article><div class="reader-actions">'+links+'</div>';
   window.scrollTo({top:0,behavior:"smooth"});
  }
- function closeReader(){ $("#reader").classList.remove("open");$("#home").style.display="block";window.scrollTo({top:0,behavior:"smooth"}); }
+ function closeReader(){ $("#reader").classList.remove("open");$("#home").style.display="block";history.replaceState("",document.title,window.location.pathname+window.location.search);window.scrollTo({top:0,behavior:"smooth"}); }
  $("#backHome").addEventListener("click",closeReader);
  window.addEventListener("hashchange",()=>{const m=location.hash.match(/^#read\/(.+)$/);if(m)openReader(decodeURIComponent(m[1]));else if($("#reader").classList.contains("open"))closeReader()});
  document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#read/"]');if(a){const m=a.getAttribute("href").match(/^#read\/(.+)$/);if(m){e.preventDefault();location.hash="read/"+m[1]}}});
