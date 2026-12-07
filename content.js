@@ -1,14 +1,74 @@
+const SECTIONS = [
+  {
+    id: "Power",
+    num: "01",
+    symbol: "◈",
+    color: "#ffd600",
+    textColor: "#111111",
+    tagline: "Law, policy, geopolitics, and the machinery of the state.",
+    intro: "Power is never neutral. From parliamentary debates, public policy, and welfare delivery to international relations and political economy, this section examines how states, markets, and institutions distribute authority—and how feminist analysis reveals who writes the rules and who pays the price."
+  },
+  {
+    id: "Society",
+    num: "02",
+    symbol: "✳",
+    color: "#e91e63",
+    textColor: "#ffffff",
+    tagline: "Culture, caste, class, media, and everyday resistance.",
+    intro: "Politics lives in our homes, screens, classrooms, and workplaces long before it reaches a ballot box. Here, we unpack Indian pop culture, cinema, literature, caste and class hierarchies, family structures, and grassroots movements to question the norms we are taught to take for granted."
+  },
+  {
+    id: "Bodies & Minds",
+    num: "03",
+    symbol: "◎",
+    color: "#10b981",
+    textColor: "#111111",
+    tagline: "Health, autonomy, sexuality, and the politics of care.",
+    intro: "Our bodies and mental wellbeing are deeply political terrain. Curated with a commitment to sourced, accessible, and stigma-free reporting, this section explores reproductive justice, mental health, disability, sexuality, and unpaid care work—treating personal health as a matter of public accountability."
+  },
+  {
+    id: "Rainbow",
+    num: "04",
+    symbol: "◈",
+    color: "#a855f7",
+    textColor: "#ffffff",
+    tagline: "Queer lives, rights, and liberation beyond the binary.",
+    intro: "Moving past tokenism, Rainbow centers LGBTQIA+ histories, legal battles, healthcare access, and everyday lived realities across India. Written with queer voices and community-rooted care, this desk explores what it means to build a world beyond rigid gender and sexual binaries."
+  },
+  {
+    id: "Many Indias",
+    num: "05",
+    symbol: "▤",
+    color: "#ff6b35",
+    textColor: "#111111",
+    tagline: "Portraits and lived realities from every corner of the map.",
+    intro: "There is no single story of Indian womanhood. Many Indias brings together grounded portraits, oral histories, and regional reporting centering rural, Northeast, hill, Dalit, Bahujan, Adivasi, minority, and working-class women—told in their own words and with their full agency."
+  },
+  {
+    id: "Changemakers",
+    num: "06",
+    symbol: "⌗",
+    color: "#1d4ed8",
+    textColor: "#ffffff",
+    tagline: "Feminist case studies of figures who shifted the needle.",
+    intro: "How do individuals challenge entrenched systems—and where do their efforts meet structural limits? Through critical, research-backed case studies of poets, diplomats, artists, activists, and digital creators, we examine the barriers they navigated, the collective labour behind them, and what their journeys teach us today."
+  }
+];
+
 const publications = [
   {
     "id": 1,
     "title": "A Woman’s Right to the City Should Not End at Sunset",
-    "category": "Society & Culture",
-    "type": "Article",
+    "section": "Society",
+    "format": "Essay",
+    "tags": ["Urban Space", "Safety", "Public Life", "Care Work"],
+    "region": "Pan-India",
     "author": "Soumya Sharma",
     "date": "25 October 2026",
     "readTime": "3 min read",
     "image": "assets/gulabi/07-nari-tv-poster.webp",
-    "description": "Gender, safety and the restrictions we have learned to call protection",
+    "description": "Gender, safety and the restrictions we have learned to call protection.",
+    "summary": "When society responds to street harassment by policing women's curfews and clothing instead of fixing public infrastructure, 'protection' becomes a polite word for exclusion.",
     "body": [
       "A woman deciding whether to take an evening walk should not have to calculate which roads are safe, what time she must return or whether her clothes will invite comment. Yet for many women, ordinary choices are still treated as risks to be managed. A visit to a neighbourhood park, a walk home from work or a few minutes on the terrace can become the subject of family instructions and public scrutiny. The restrictions are often presented as concern for her safety. The effect, however, is to reduce her freedom.",
       "There is a serious problem with a society that responds to the threat of harassment by regulating the movements of those who might face it. Women are asked to avoid certain places, dress differently, travel with someone or stay inside after dark. Meanwhile, the behaviour that makes those precautions necessary is too often accepted as inevitable. Safety is important, but safety without freedom cannot be the final goal. If the burden of preventing violence falls mainly on women, the social conditions that enable it remain largely untouched.",
@@ -20,18 +80,21 @@ const publications = [
       "Women should not be asked to choose between dignity and independence, or safety and visibility. The measure of a fair society is not how strongly it claims to protect women, but how confidently women can inhabit its classrooms, offices, streets and parks on their own terms. The right to public life belongs to them, after sunset as much as before it."
     ],
     "pdf": "",
-    "href": "#article-1"
+    "href": "women-and-the-city.html"
   },
   {
     "id": 2,
     "title": "When a Student Protest Loses Sight of Its Demands",
-    "category": "Society & Culture",
-    "type": "Article",
+    "section": "Power",
+    "format": "Essay",
+    "tags": ["Student Dissent", "Higher Education", "Democracy", "Accountability"],
+    "region": "North",
     "author": "Soumya Sharma",
     "date": "25 October 2026",
     "readTime": "3 min read",
     "image": "assets/gulabi/04-pink-revolt-poster.webp",
-    "description": "The case for reform, peaceful dissent and political consistency",
+    "description": "The case for reform, peaceful dissent and political consistency.",
+    "summary": "Student movements gain democratic legitimacy when they stay anchored to verifiable demands and institutional accountability rather than partisan slogans.",
     "body": [
       "A student protest can begin with a straightforward demand: fair examinations, accountable institutions or a better education system. Such demands matter because students live with the consequences of administrative failures for years. A delayed recruitment cycle can disrupt plans for work; an examination irregularity can destroy trust in a process that claims to reward effort. Dissent gives those concerns a public voice when formal channels have failed to respond.",
       "But supporting the right to protest does not mean endorsing every statement made at a protest. A gathering often includes people with different political commitments, personal grievances and priorities. Its message can expand beyond the original issue, sometimes so quickly that the reason students came together is no longer clear. At that point, criticism of the protest’s rhetoric should not automatically be treated as opposition to the students’ demands.",
@@ -44,18 +107,21 @@ const publications = [
       "A protest succeeds in a deeper sense when it makes an issue harder to ignore and a solution easier to understand. Students should not be forced to choose between demanding reform and thinking independently. Their strongest contribution to public life may be precisely that combination: the courage to question authority, and the judgment to question their own side as well."
     ],
     "pdf": "",
-    "href": "#article-2"
+    "href": "student-dissent.html"
   },
   {
     "id": 3,
     "title": "Human Rights Cannot Depend on Who Is Suffering",
-    "category": "Society & Culture",
-    "type": "Article",
+    "section": "Power",
+    "format": "Essay",
+    "tags": ["Human Rights", "Minorities", "South Asia", "Geopolitics"],
+    "region": "South Asia",
     "author": "Soumya Sharma",
     "date": "25 October 2026",
     "readTime": "3 min read",
     "image": "assets/gulabi/03-palestine-solidarity-poster.webp",
-    "description": "Why concern for minorities must cross borders and political loyalties",
+    "description": "Why concern for minorities must cross borders and political loyalties.",
+    "summary": "Universal human rights fail the moment empathy becomes selective—defending civilians in Gaza and religious minorities in Bangladesh requires the same consistent standard.",
     "body": [
       "Public outrage can travel astonishing distances. A video from another country may provoke marches, statements and urgent calls for justice. Yet violence or intimidation closer to home, or across a neighbouring border, can receive far less attention. The unevenness raises an uncomfortable question: do we defend human rights as a principle, or do we defend them most loudly when the victims fit a cause we already support?",
       "Concerns about the security of religious minorities in Bangladesh bring that question into sharp focus. Reports and allegations of attacks, threats or discrimination warrant careful investigation, protection for those at risk and an honest response from the authorities. They should not be reduced to material for rivalry between political camps in India. A person’s right to safety does not depend on whether the victim shares our religion, nationality or political outlook.",
@@ -68,18 +134,21 @@ const publications = [
       "Human rights will always be discussed in a world shaped by interests, loyalties and imperfect information. Consistency does not require identical reactions to every event. It requires the same moral starting point: violence against civilians is wrong, discrimination should be challenged and allegations must be examined fairly. A principle has little value if it disappears when the victim becomes politically inconvenient."
     ],
     "pdf": "",
-    "href": "#article-3"
+    "href": "human-rights-solidarity.html"
   },
   {
     "id": 4,
     "title": "A Name, a Shadow: Gender Apartheid and the Erasure of Women’s Personhood",
-    "category": "Gender & Society",
-    "type": "Article",
-    "author": "Somya Sharma",
+    "section": "Many Indias",
+    "format": "Essay",
+    "tags": ["Gender Apartheid", "Personhood", "Afghanistan", "Feminist Theory"],
+    "region": "South Asia",
+    "author": "Soumya Sharma",
     "date": "1 December 2026",
     "readTime": "5 min read",
     "image": "assets/gulabi/05-desi-bhabhi-poster.webp",
     "description": "On Afghan women, the politics of naming, and the denial of personhood.",
+    "summary": "Drawing on Simone de Beauvoir and Hannah Arendt, this essay examines how stripping women of their names, movement, and public visibility institutionalises gender apartheid.",
     "body": [
       "I was wearing a sleeveless top when I became conscious of the discomfort of some men around me. It was as though an ordinary choice about my clothing had crossed an invisible boundary—as though a woman’s uncovered shoulders were an offence that required explanation. In that moment, my thoughts travelled to Afghan women whose choices, movement and public presence are subject to far more severe restrictions. The contrast was difficult to bear. What I experienced as social disapproval, they may experience as a system that seeks to govern almost every aspect of their lives.",
       "I thought of women who are prevented from moving freely, whose access to education and public life is restricted, and whose independence is made conditional on the presence or permission of a male guardian, a mahram. The point is not to turn their lives into a distant tragedy or to imagine that every Afghan woman has the same experience. It is to recognise the political structure behind these restrictions: women are treated not as autonomous persons, but as dependants whose legitimacy is mediated through men.",
@@ -92,18 +161,21 @@ const publications = [
       "A woman’s name should not need a man’s permission to be spoken. Her identity should not be conditional, her movement should not require a chaperone, and her rights should not depend on whether she is recognised as someone’s relation. To insist on women’s names is to insist on their individuality; to insist on their personhood is to insist that they belong to the human and political world as subjects in their own right. No woman should have to live as another person’s shadow."
     ],
     "pdf": "",
-    "href": "#article-4"
+    "href": "a-name-a-shadow.html"
   },
   {
     "id": 5,
-    "title": "Platform visibility and protest recirculation in the Cockroach Janta Party movement",
-    "category": "Digital Politics & Protest",
-    "type": "Research Paper",
+    "title": "Platform Visibility and Protest Recirculation in the Cockroach Janta Party Movement",
+    "section": "Power",
+    "format": "Research Paper",
+    "tags": ["Digital Protest", "Platform Governance", "Social Movements", "India"],
+    "region": "North",
     "author": "Nitesh Kumar Yadav",
     "date": "2 October 2026",
     "readTime": "Preprint · 23 pages",
     "image": "assets/gulabi/08-geopolitics-collage.webp",
     "description": "A qualitative documentary case study of how the Cockroach Janta Party connected platform visibility, street protest and the recirculation of protest material in India.",
+    "summary": "Drawing on 19 documentary records and participant observation from May–July 2026, this preprint introduces a visibility–action–recirculation model of contemporary street mobilisation.",
     "body": [
       "This paper examines how the Cockroach Janta Party connected digital communication with street protest in India between May and July 2026. It draws on nineteen public documentary records and a separately identified retrospective account of the author’s participation.",
       "The analysis follows mobilisation appeals, a request to share protest photographs and videos, Sonam Wangchuk’s involvement, and disputes over platform access. The author’s recollections describe small early gatherings, brief visits by some attendees, and volunteers who hoped the protest would grow without knowing how far it would spread.",
@@ -111,38 +183,59 @@ const publications = [
       "The evidence supports deliberate organising practices and reported interruptions, while leaving the effects of recommendation systems, emotional appeals and later circulation on attendance unresolved."
     ],
     "pdf": "https://doi.org/10.31235/osf.io/8tj24_v1",
-    "href": "#article-5"
+    "href": "platform-visibility-cjp.html"
   },
   {
     "id": 6,
     "title": "Mamdani and the Politics of a New Socialist Moment",
-    "category": "Geopolitics",
-    "type": "Article",
+    "section": "Changemakers",
+    "format": "Case Study",
+    "tags": ["Democratic Socialism", "Zohran Mamdani", "Political Economy", "US Politics"],
+    "region": "Global",
     "author": "Soumya Sharma",
     "date": "7 December 2026",
     "readTime": "5 min read",
     "image": "assets/gulabi/15-mamdani-capitalism-art.webp.png?v=6",
-    "description": "Why one New York victory cannot explain the enduring structural appeal of democratic socialism",
+    "description": "Why one New York victory cannot explain the enduring structural appeal of democratic socialism.",
+    "summary": "A political-theory reading of Zohran Mamdani's New York campaign through Karl Polanyi, Jürgen Habermas, and Erik Olin Wright—showing why structural crises, not single personalities, sustain socialist movements.",
     "body": [
-      "I can see the dawn of a better day for humanity -Eugene V. Debs",
-      "Mamdani connected his political vision with the historical optimism of American socialist movement. Socialism is a political ideology emerged in modern time in Europe against the rise of capitalism . Socialist aimed at establishing the modern society on different lines which can address growing inequality and exploitation. Defining socialism is a task as it has a lot of variety , CEM Joad compared it with a hat that has lost its shaped . It is driven by",
-      "a) value of equality and social justice",
-      "b) equitable distribution of wealth",
-      "c) addressing the concerns of poor and giving them life of dignity",
-      "Edward Bernstein is right when he says socialism is more a movement than rigid doctrine . Two types are • revolutionary socialism(Eastern Europe)and •evolutionary or democratic socialism(Western Europe)",
-      "The agenda of democratic socialism has been better wages , working condition and social safety nets",
-      "For a country whose foundation is based on liberalism , socialism is ought to be a peripheral idea however the economic depression of 1930s let Roosevelt introduce New Deal acts based on kyennes ideas where USA took a turn towards welfare state .",
-      "With the collapse of communism in USSR it has been a normal tendency among the scholar to declare socialism as dustbin of history .",
-      "Victory of mamdani in Newyork , a city where World Trade Centre and Wall Street is located , Zohran representing a coalition known as Democratic Socialist of America not to be confused with Democratic Party . Yet they support Democrats because of shared concerns was seen as revival of democratic socialism . It is indeed unprecedented in history of US yet it would be an exaggeration to say this as the revival. Democratic socialism never lost it’s space completely in Europe . The continued relevance of socialism cannot be limited to the victory of one person we have to enquire into the structural factor .",
-      "Karl Polyani in his book The Great Transformation talked about two movement",
-      "Whenever free market dominates it eventually leads to the demand for social redistribution , so rise in capitalism puts pressure on socialism",
-      "Habermas in his analysis of the crisis of capitalism talks about the revival of the public sphere .",
-      "Eshter and Abhijeet Banarjee in their book Good economy for hard times wrote that we require accountable institutions to protect people from shock .",
-      "Erik Wright in his book Can socialism work in 21st century advocated combining the strategies of taming , resisting and escaping capitalism to gradually expand democratic and egalitarian alternative .",
-      "Mamdani is the product of socialism , and a structure is bigger than a person . To say winning Mamdani is the revival of democratic socialism is nothing but Falsification.",
-      "MADANI,S SOCIALISM BY SOUMYA SHARMA"
-],
+      "“I can see the dawn of a better day for humanity.” — Eugene V. Debs",
+      "Mamdani connected his political vision with the historical optimism of the American socialist movement. Socialism emerged in modern Europe against the rise of industrial capitalism, aiming to reorganise society to address growing inequality and exploitation. Defining socialism is complex because of its many traditions—C.E.M. Joad famously compared it to a hat that has lost its shape—yet it remains driven by three core commitments: equality and social justice, equitable distribution of wealth, and guaranteeing working people a life of dignity.",
+      "Eduard Bernstein rightly observed that socialism is more a living movement than a rigid doctrine, broadly divided between revolutionary socialism in Eastern Europe and evolutionary or democratic socialism in Western Europe. The agenda of democratic socialism centers on living wages, dignified working conditions, and universal social safety nets.",
+      "In a country whose institutional foundation rests on classical liberalism, socialism has long been treated as peripheral. Yet the Great Depression of the 1930s pushed Franklin D. Roosevelt to introduce New Deal reforms shaped by Keynesian economics, turning the United States toward a welfare state. Following the collapse of the USSR, many commentators hastily consigned all forms of socialism to the dustbin of history.",
+      "Against that backdrop, Zohran Mamdani’s breakthrough in New York—home to Wall Street and the heart of global finance—representing the Democratic Socialists of America (DSA) was widely hailed as a sudden revival of democratic socialism. While historic in US urban politics, calling a single electoral victory 'the revival' exaggerates individual agency over structural forces. Democratic socialism never vanished in Europe, and its endurance cannot be reduced to one candidate.",
+      "Karl Polanyi, in The Great Transformation, identified the 'double movement': whenever unchecked free markets dominate society, they inevitably provoke a counter-movement demanding social protection and redistribution. Rising capitalist inequality itself generates the pressure for socialist alternatives.",
+      "Jürgen Habermas, analysing the legitimation crises of late capitalism, pointed to the renewal of the public sphere as essential for democratic accountability. Similarly, Esther Duflo and Abhijit Banerjee argue in Good Economics for Hard Times that accountable public institutions are indispensable to shield ordinary people from economic shocks. Meanwhile, Erik Olin Wright, in How to Be an Anticapitalist in the Twenty-First Century, advocated combining strategies of taming, resisting, and escaping capitalism to expand egalitarian institutions.",
+      "Mamdani is a product of enduring structural contradictions—and a structure is always larger than a single leader. Treating one electoral win as the sole cause of democratic socialism's relevance mistakes the symptom for the movement."
+    ],
     "pdf": "",
-    "href": "#article-6"
+    "href": "mamdani-socialism.html"
+  },
+  {
+    "id": "citizenship-on-the-move-bihar-buxar",
+    "title": "Citizenship on the Move: Electoral Administration, Ordinary Residence and Circular Migration in Bihar",
+    "section": "Power",
+    "format": "Research Paper",
+    "tags": ["Electoral Administration", "Circular Migration", "Bihar", "Public Policy"],
+    "region": "East",
+    "author": "Nitesh Kumar Yadav",
+    "date": "10 November 2026",
+    "readTime": "11 min read",
+    "image": "assets/gulabi/13-gulabi-art-atlas.webp",
+    "description": "An institutional case study of Buxar Assembly Constituency No. 200 against Bihar’s 2025 Special Intensive Revision (SIR).",
+    "summary": "Examining official roll records from Buxar AC 200 during Bihar's 2025 Special Intensive Revision reveals how fixed-residence verification rules collide with circular labour migration.",
+    "body": [
+      "## Work and Residence Coming Apart",
+      "For millions of internal and circular migrants across India, work happens in cycles: leaving a village or town for months in Delhi, Punjab, Maharashtra, or Gujarat while keeping a household, family, land, and social attachments rooted at home. Electoral institutions built around fixed territorial constituencies struggle with this rhythm—creating what this paper terms ‘Citizenship on the Move.’",
+      "## Legal Ordinary Residence vs. Ground Verification",
+      "Indian electoral law already recognizes temporary absence. Section 20(1A) of the Representation of the People Act, 1950 explicitly states that someone temporarily absent from their ordinary residence does not cease to be ordinarily resident because of that absence alone. The challenge is administrative rather than legal: how a Booth Level Officer (BLO) conducting door-to-door verification distinguishes genuine relocation from seasonal or circular absence.",
+      "## Empirical Evidence from Buxar Assembly Constituency No. 200",
+      "Set against Bihar’s 2025 Special Intensive Revision (SIR), official electoral records for Buxar AC 200 trace a multi-stage sequence rather than simple ‘mass deletion.’ The January 2025 roll listed 303,637 electors; the SIR draft dropped to approximately 280,028; citizens subsequently filed 4,878 Form 6 claims (4,672 admitted) and 1,647 Form 7 objections (1,564 admitted), bringing the proposed final roll to 285,544 electors.",
+      "Official audits also recorded 2,595 electors classified as ‘shifted.’ ‘Shifted’ is an administrative label, not sociologically identical to ‘circular migrant.’ Aggregate records cannot prove individual migration histories or explain aggregate turnout on their own, but they expose how difficult it is for mobile workers hundreds of kilometres away to respond to verification notices.",
+      "## Policy Implications",
+      "Delivering both clean rolls and democratic inclusion requires five steps: making temporary absence explicit in BLO verification rules; using SMS, online portals and local notices to reach mobile electors; making claims-and-objections accessible to distant workers; linking anonymised migration and voter-roll data; and continuing careful, transparent testing of domestic remote-voting safeguards."
+    ],
+    "pdf": "",
+    "href": ""
   }
 ];
