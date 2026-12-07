@@ -1,7 +1,19 @@
 # Gulabi Bagawat
 
-Feminist journal at https://gulabibagawat.github.io/ hosted from GULABIBAGAWAT/gulabibagawat.github.io main branch root.
+Feminist journal at https://gulabibagawat.in/ hosted from the `GULABIBAGAWAT/gulabibagawat.github.io` repository's `main` branch.
 
-Home, Articles, Disciplines and Our Vision use distinct pink palettes. Three complete essays by Soumya Sharma each have a dedicated reading page. Update content.js and corresponding article HTML when editing published writing. Editorial covers are AI-generated illustrations, not documentary photography. Mandala artwork is original SVG with CSS 3D layers and pointer motion. All motion respects prefers-reduced-motion. No build dependencies.
+## Site structure
 
-Contact/submission mailto links still use placeholder addresses and must be configured before accepting submissions.
+- `index.html` — homepage and latest research highlights
+- `articles.html` — the single publication archive and in-page article reader
+- `about.html` — vision and founding contributors
+- `disciplines.html` — fields of inquiry
+- `content.js` — publication records and original article text
+- `app.js` — archive search, filters and article reader
+- `style.css`, `pink.css`, `gulabi-visuals.css` — site styling
+- `motion.js`, `gulabi-visuals.js` — motion, navigation and visual gallery
+- `assets/gulabi/` — uploaded editorial artwork and brand assets
+
+Legacy article URLs are lightweight redirects to the matching article in `articles.html`. They are retained so previously shared links continue to work; they do not contain separate copies of the articles.
+
+The site uses no build dependencies. Keep `.nojekyll` and `CNAME` in the repository root for GitHub Pages.
