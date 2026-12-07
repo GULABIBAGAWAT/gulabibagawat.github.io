@@ -112,5 +112,30 @@ const publications = [
     ],
     "pdf": "https://doi.org/10.31235/osf.io/8tj24_v1",
     "href": "platform-visibility-cjp.html"
+  },
+  {
+    "id": 6,
+    "title": "Mamdani and the Politics of a New Socialist Moment",
+    "category": "Geopolitics",
+    "type": "Article",
+    "author": "Soumya Sharma",
+    "date": "7 December 2026",
+    "readTime": "5 min read",
+    "image": "assets/gulabi/08-geopolitics-collage.webp",
+    "description": "Why one New York victory cannot explain the enduring structural appeal of democratic socialism",
+    "body": [
+      "“I can see the dawn of a better day for humanity,” wrote Eugene V. Debs. That line captures the historical optimism that runs through Zohran Mamdani’s political vision. His rise has brought renewed attention to democratic socialism in the United States, but the meaning of that moment is larger than the electoral success of one politician.",
+      "Socialism emerged in modern Europe as a response to the inequalities and exploitation associated with capitalism. It has never been a single, rigid doctrine. Its traditions differ, but recurring concerns include equality and social justice, a fairer distribution of wealth, and the ability of poorer people to live with dignity. As Edward Bernstein suggested, socialism is better understood as a movement than as a fixed creed.",
+      "The socialist tradition itself contains different paths. Revolutionary socialism sought transformation through rupture, while evolutionary or democratic socialism pursued change through democratic institutions, organised movements and reform. Democratic socialist agendas have often centred on better wages, improved working conditions and social safety nets. These demands have shaped welfare politics even in countries whose political foundations are strongly liberal.",
+      "The United States offers an instructive example. Socialism was often treated as peripheral to the country’s political identity, yet the Great Depression created pressure for a stronger public role in economic life. Franklin D. Roosevelt’s New Deal, influenced by Keynesian thinking, expanded the welfare-state direction of American policy. This history complicates the claim that social protection and public intervention are wholly foreign to the American political tradition.",
+      "The collapse of the Soviet Union encouraged some observers to declare socialism finished. But the decline of one model did not erase democratic socialist movements, nor did it remove the inequalities that had made socialist arguments politically relevant. Democratic socialism continued to have a place in European politics, while debates over welfare, labour rights and redistribution remained part of public life elsewhere.",
+      "Mamdani’s victory in New York is symbolically striking: a city associated with Wall Street and global finance elected a candidate linked to the Democratic Socialists of America. The organisation is distinct from the Democratic Party, although its members may work with Democrats where they share political objectives. The result is significant, but describing it as the sudden revival of socialism would overstate what one election can establish.",
+      "The deeper question is structural. Karl Polanyi’s account in The Great Transformation describes the tensions created when market relations expand into social life. When the pressures of an unrestrained market become difficult to bear, demands for social protection and redistribution can grow in response. In this sense, the expansion of capitalism can also create the conditions in which socialist politics becomes persuasive.",
+      "Other thinkers help widen the frame. Jürgen Habermas’s analysis of capitalism’s crises draws attention to the public sphere and the conditions for democratic debate. Esther Duflo and Abhijit Banerjee, in Good Economics for Hard Times, emphasise the importance of accountable institutions capable of protecting people against economic shocks. Erik Olin Wright’s work on real utopias explores strategies of taming, resisting and escaping capitalism as ways to expand democratic and egalitarian alternatives.",
+      "Mamdani, then, should be understood as part of a longer political and intellectual history—not as its sole author. A political structure is larger than an individual electoral victory. The significance of his campaign lies in the questions it brings back to the centre of debate: who benefits from economic growth, who bears its costs, and what institutions can make dignity and security more widely available?",
+      "To call this election the revival of democratic socialism is therefore too simple. Socialism did not disappear, and its continued relevance cannot be measured by one candidate’s success. Mamdani is better read as a product of enduring social pressures and political traditions. The structure is bigger than the person."
+    ],
+    "pdf": "",
+    "href": "mamdani-socialism.html"
   }
 ];
