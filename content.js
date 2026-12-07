@@ -136,6 +136,6 @@ const publications = [
       "To call this election the revival of democratic socialism is therefore too simple. Socialism did not disappear, and its continued relevance cannot be measured by one candidate’s success. Mamdani is better read as a product of enduring social pressures and political traditions. The structure is bigger than the person."
     ],
     "pdf": "",
-    "href": "mamdani-socialism.html"
+    "href": "mamdani-socialism/"
   }
 ];
