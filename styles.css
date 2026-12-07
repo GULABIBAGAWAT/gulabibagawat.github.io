@@ -541,7 +541,7 @@ img { max-width: 100%; display: block; }
   justify-content: space-between;
   gap: 14px;
 }
-.person:last-child { border-right: 0; background: var(--yellow); }
+.person:last-child { border-right: 0; background: transparent; }
 .avatar {
   width: 88px;
   height: 88px;
