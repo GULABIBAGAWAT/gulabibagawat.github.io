@@ -1,0 +1,169 @@
+{
+  "name": "Gulabi Bagawat",
+  "url": "https://gulabibagawat.in",
+  "description": "An independent feminist journal of politics, research, resistance and ideas.",
+  "email": "bobbyyadav9621@gmail.com",
+  "defaultImage": "/assets/gulabi/14-gulabi-bagawat-logo.webp.png",
+  "sections": [
+    {
+      "name": "Power",
+      "slug": "power",
+      "description": "Institutions, ideology, political economy, protest and movements."
+    },
+    {
+      "name": "Society",
+      "slug": "society",
+      "description": "Identity, rights, culture, communities and social change."
+    },
+    {
+      "name": "Bodies & Minds",
+      "slug": "bodies-minds",
+      "description": "Gender, sexuality, health, care, embodiment and autonomy."
+    },
+    {
+      "name": "Rainbow",
+      "slug": "rainbow",
+      "description": "Queer lives, identities, rights, culture and solidarity."
+    },
+    {
+      "name": "Many Indias",
+      "slug": "many-indias",
+      "description": "Regional voices, caste, class, language, migration and lived realities."
+    },
+    {
+      "name": "Changemakers",
+      "slug": "changemakers",
+      "description": "Movements, organisers, community initiatives and transformative practice."
+    }
+  ],
+  "pages": [
+    {
+      "permalink": "/",
+      "type": "home",
+      "title": "Politics through a feminist lens",
+      "description": "An independent feminist journal of politics, research, resistance and ideas."
+    },
+    {
+      "permalink": "/articles/index.html",
+      "type": "articles",
+      "title": "Articles and research",
+      "description": "Essays, research papers, explainers, interviews, case studies and daily ideas."
+    },
+    {
+      "permalink": "/start-here/index.html",
+      "type": "glossary",
+      "title": "Start Here — Feminism 101",
+      "description": "A plain-language glossary of feminist ideas and terms."
+    },
+    {
+      "permalink": "/contribute/index.html",
+      "type": "contribute",
+      "title": "Contribute",
+      "description": "Pitch an essay, research paper, explainer, interview, case study or daily idea."
+    },
+    {
+      "permalink": "/editorial-standards/index.html",
+      "type": "standards",
+      "title": "Editorial Standards",
+      "description": "Editorial principles for accuracy, fairness, inclusion, sourcing and corrections."
+    },
+    {
+      "permalink": "/about/index.html",
+      "type": "about",
+      "title": "About Gulabi Bagawat",
+      "description": "The vision and founding contributors of Gulabi Bagawat."
+    },
+    {
+      "permalink": "/power/index.html",
+      "type": "section",
+      "section": "Power",
+      "title": "Power",
+      "description": "Institutions, ideology, political economy, protest and movements."
+    },
+    {
+      "permalink": "/society/index.html",
+      "type": "section",
+      "section": "Society",
+      "title": "Society",
+      "description": "Identity, rights, culture, communities and social change."
+    },
+    {
+      "permalink": "/bodies-minds/index.html",
+      "type": "section",
+      "section": "Bodies & Minds",
+      "title": "Bodies & Minds",
+      "description": "Gender, sexuality, health, care, embodiment and autonomy."
+    },
+    {
+      "permalink": "/rainbow/index.html",
+      "type": "section",
+      "section": "Rainbow",
+      "title": "Rainbow",
+      "description": "Queer lives, identities, rights, culture and solidarity."
+    },
+    {
+      "permalink": "/many-indias/index.html",
+      "type": "section",
+      "section": "Many Indias",
+      "title": "Many Indias",
+      "description": "Regional voices, caste, class, language, migration and lived realities."
+    },
+    {
+      "permalink": "/changemakers/index.html",
+      "type": "section",
+      "section": "Changemakers",
+      "title": "Changemakers",
+      "description": "Movements, organisers, community initiatives and transformative practice."
+    }
+  ],
+  "glossary": [
+    [
+      "Agency",
+      "The capacity to make choices and act within social and political constraints."
+    ],
+    [
+      "Bodily autonomy",
+      "The right to make decisions about one's body, health, sexuality and reproduction without coercion."
+    ],
+    [
+      "Care work",
+      "Paid and unpaid work that sustains people and communities, often undervalued."
+    ],
+    [
+      "Consent",
+      "A freely given, informed and specific agreement that can be withdrawn."
+    ],
+    [
+      "Gender",
+      "Social meanings, roles, identities and expectations associated with gender."
+    ],
+    [
+      "Intersectionality",
+      "How caste, class, race, gender, disability and sexuality interact to shape power."
+    ],
+    [
+      "Patriarchy",
+      "Social relations and institutions that privilege men and masculinity."
+    ],
+    [
+      "Queer",
+      "An umbrella term used by some people for sexualities and gender identities outside dominant norms."
+    ],
+    [
+      "Reproductive justice",
+      "The right to have children, not to have children, and to raise children in safe communities."
+    ],
+    [
+      "Social reproduction",
+      "The work that sustains people and society, including care and domestic labour."
+    ],
+    [
+      "Transgender",
+      "An umbrella term for people whose gender identity differs from the sex assigned at birth."
+    ],
+    [
+      "Unpaid labour",
+      "Work without direct pay, including domestic, emotional and community labour."
+    ]
+  ]
+}
