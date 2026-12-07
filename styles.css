@@ -209,12 +209,12 @@ img { max-width: 100%; display: block; }
   background: var(--pink);
   color: var(--white);
 }
-.badge[data-sec="Power"] { background: var(--yellow); color: var(--ink); }
-.badge[data-sec="Society"] { background: var(--pink); color: var(--white); }
-.badge[data-sec="Bodies & Minds"] { background: var(--mint); color: var(--ink); }
-.badge[data-sec="Rainbow"] { background: var(--purple); color: var(--white); }
-.badge[data-sec="Many Indias"] { background: var(--orange); color: var(--ink); }
-.badge[data-sec="Changemakers"] { background: var(--blue); color: var(--white); }
+.badge[data-sec="Power"] { background: #fff0b8; color: #391629; border-color: #d9b95a; }
+.badge[data-sec="Society"] { background: #f7c5d9; color: #391629; border-color: #d98aa9; }
+.badge[data-sec="Bodies & Minds"] { background: #ccefe0; color: #173329; border-color: #86bda5; }
+.badge[data-sec="Rainbow"] { background: #e8d8fa; color: #38204d; border-color: #b99bd8; }
+.badge[data-sec="Many Indias"] { background: #ffe0cc; color: #512b1a; border-color: #dfa47e; }
+.badge[data-sec="Changemakers"] { background: #dbe6ff; color: #1d315c; border-color: #9bb4e8; }
 
 .format-pill {
   display: inline-block;
