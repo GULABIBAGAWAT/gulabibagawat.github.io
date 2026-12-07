@@ -101,3 +101,16 @@ footer,.site-footer{background:#240d1b!important;color:#fff!important}
   background: #ffd43b;
   color: #111;
 }
+.contributors-grid {
+  grid-template-columns: repeat(2, 1fr) !important;
+}
+
+.contributors-grid .person:nth-child(4) {
+  background: var(--paper, #fffdf9) !important;
+}
+
+@media (max-width: 720px) {
+  .contributors-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
