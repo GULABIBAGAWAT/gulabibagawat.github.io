@@ -66,7 +66,7 @@ const publications = [
     "author": "Soumya Sharma",
     "date": "25 October 2026",
     "readTime": "3 min read",
-    "image": "assets/gulabi/gulabi-bagawat-cover.webp.png",
+    "image": "assets/gulabi/gulabi-bagawat-cover-optimized.webp",
     "description": "Gender, safety and the restrictions we have learned to call protection.",
     "summary": "When society responds to street harassment by policing women's curfews and clothing instead of fixing public infrastructure, 'protection' becomes a polite word for exclusion.",
     "body": [
