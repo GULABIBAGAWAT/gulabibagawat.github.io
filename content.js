@@ -20,7 +20,7 @@ const publications = [
       "Women should not be asked to choose between dignity and independence, or safety and visibility. The measure of a fair society is not how strongly it claims to protect women, but how confidently women can inhabit its classrooms, offices, streets and parks on their own terms. The right to public life belongs to them, after sunset as much as before it."
     ],
     "pdf": "",
-    "href": "women-and-the-city.html"
+    "href": "#article-1"
   },
   {
     "id": 2,
@@ -44,7 +44,7 @@ const publications = [
       "A protest succeeds in a deeper sense when it makes an issue harder to ignore and a solution easier to understand. Students should not be forced to choose between demanding reform and thinking independently. Their strongest contribution to public life may be precisely that combination: the courage to question authority, and the judgment to question their own side as well."
     ],
     "pdf": "",
-    "href": "student-dissent.html"
+    "href": "#article-2"
   },
   {
     "id": 3,
@@ -68,7 +68,7 @@ const publications = [
       "Human rights will always be discussed in a world shaped by interests, loyalties and imperfect information. Consistency does not require identical reactions to every event. It requires the same moral starting point: violence against civilians is wrong, discrimination should be challenged and allegations must be examined fairly. A principle has little value if it disappears when the victim becomes politically inconvenient."
     ],
     "pdf": "",
-    "href": "human-rights-solidarity.html"
+    "href": "#article-3"
   },
   {
     "id": 4,
@@ -92,7 +92,7 @@ const publications = [
       "A woman’s name should not need a man’s permission to be spoken. Her identity should not be conditional, her movement should not require a chaperone, and her rights should not depend on whether she is recognised as someone’s relation. To insist on women’s names is to insist on their individuality; to insist on their personhood is to insist that they belong to the human and political world as subjects in their own right. No woman should have to live as another person’s shadow."
     ],
     "pdf": "",
-    "href": "a-name-a-shadow.html"
+    "href": "#article-4"
   },
   {
     "id": 5,
@@ -111,7 +111,7 @@ const publications = [
       "The evidence supports deliberate organising practices and reported interruptions, while leaving the effects of recommendation systems, emotional appeals and later circulation on attendance unresolved."
     ],
     "pdf": "https://doi.org/10.31235/osf.io/8tj24_v1",
-    "href": "platform-visibility-cjp.html"
+    "href": "#article-5"
   },
   {
     "id": 6,
@@ -124,18 +124,25 @@ const publications = [
     "image": "assets/gulabi/15-mamdani-capitalism-art.webp.png?v=6",
     "description": "Why one New York victory cannot explain the enduring structural appeal of democratic socialism",
     "body": [
-      "“I can see the dawn of a better day for humanity,” wrote Eugene V. Debs. That line captures the historical optimism that runs through Zohran Mamdani’s political vision. His rise has brought renewed attention to democratic socialism in the United States, but the meaning of that moment is larger than the electoral success of one politician.",
-      "Socialism emerged in modern Europe as a response to the inequalities and exploitation associated with capitalism. It has never been a single, rigid doctrine. Its traditions differ, but recurring concerns include equality and social justice, a fairer distribution of wealth, and the ability of poorer people to live with dignity. As Edward Bernstein suggested, socialism is better understood as a movement than as a fixed creed.",
-      "The socialist tradition itself contains different paths. Revolutionary socialism sought transformation through rupture, while evolutionary or democratic socialism pursued change through democratic institutions, organised movements and reform. Democratic socialist agendas have often centred on better wages, improved working conditions and social safety nets. These demands have shaped welfare politics even in countries whose political foundations are strongly liberal.",
-      "The United States offers an instructive example. Socialism was often treated as peripheral to the country’s political identity, yet the Great Depression created pressure for a stronger public role in economic life. Franklin D. Roosevelt’s New Deal, influenced by Keynesian thinking, expanded the welfare-state direction of American policy. This history complicates the claim that social protection and public intervention are wholly foreign to the American political tradition.",
-      "The collapse of the Soviet Union encouraged some observers to declare socialism finished. But the decline of one model did not erase democratic socialist movements, nor did it remove the inequalities that had made socialist arguments politically relevant. Democratic socialism continued to have a place in European politics, while debates over welfare, labour rights and redistribution remained part of public life elsewhere.",
-      "Mamdani’s victory in New York is symbolically striking: a city associated with Wall Street and global finance elected a candidate linked to the Democratic Socialists of America. The organisation is distinct from the Democratic Party, although its members may work with Democrats where they share political objectives. The result is significant, but describing it as the sudden revival of socialism would overstate what one election can establish.",
-      "The deeper question is structural. Karl Polanyi’s account in The Great Transformation describes the tensions created when market relations expand into social life. When the pressures of an unrestrained market become difficult to bear, demands for social protection and redistribution can grow in response. In this sense, the expansion of capitalism can also create the conditions in which socialist politics becomes persuasive.",
-      "Other thinkers help widen the frame. Jürgen Habermas’s analysis of capitalism’s crises draws attention to the public sphere and the conditions for democratic debate. Esther Duflo and Abhijit Banerjee, in Good Economics for Hard Times, emphasise the importance of accountable institutions capable of protecting people against economic shocks. Erik Olin Wright’s work on real utopias explores strategies of taming, resisting and escaping capitalism as ways to expand democratic and egalitarian alternatives.",
-      "Mamdani, then, should be understood as part of a longer political and intellectual history—not as its sole author. A political structure is larger than an individual electoral victory. The significance of his campaign lies in the questions it brings back to the centre of debate: who benefits from economic growth, who bears its costs, and what institutions can make dignity and security more widely available?",
-      "To call this election the revival of democratic socialism is therefore too simple. Socialism did not disappear, and its continued relevance cannot be measured by one candidate’s success. Mamdani is better read as a product of enduring social pressures and political traditions. The structure is bigger than the person."
-    ],
+      "I can see the dawn of a better day for humanity -Eugene V. Debs",
+      "Mamdani connected his political vision with the historical optimism of American socialist movement. Socialism is a political ideology emerged in modern time in Europe against the rise of capitalism . Socialist aimed at establishing the modern society on different lines which can address growing inequality and exploitation. Defining socialism is a task as it has a lot of variety , CEM Joad compared it with a hat that has lost its shaped . It is driven by",
+      "a) value of equality and social justice",
+      "b) equitable distribution of wealth",
+      "c) addressing the concerns of poor and giving them life of dignity",
+      "Edward Bernstein is right when he says socialism is more a movement than rigid doctrine . Two types are • revolutionary socialism(Eastern Europe)and •evolutionary or democratic socialism(Western Europe)",
+      "The agenda of democratic socialism has been better wages , working condition and social safety nets",
+      "For a country whose foundation is based on liberalism , socialism is ought to be a peripheral idea however the economic depression of 1930s let Roosevelt introduce New Deal acts based on kyennes ideas where USA took a turn towards welfare state .",
+      "With the collapse of communism in USSR it has been a normal tendency among the scholar to declare socialism as dustbin of history .",
+      "Victory of mamdani in Newyork , a city where World Trade Centre and Wall Street is located , Zohran representing a coalition known as Democratic Socialist of America not to be confused with Democratic Party . Yet they support Democrats because of shared concerns was seen as revival of democratic socialism . It is indeed unprecedented in history of US yet it would be an exaggeration to say this as the revival. Democratic socialism never lost it’s space completely in Europe . The continued relevance of socialism cannot be limited to the victory of one person we have to enquire into the structural factor .",
+      "Karl Polyani in his book The Great Transformation talked about two movement",
+      "Whenever free market dominates it eventually leads to the demand for social redistribution , so rise in capitalism puts pressure on socialism",
+      "Habermas in his analysis of the crisis of capitalism talks about the revival of the public sphere .",
+      "Eshter and Abhijeet Banarjee in their book Good economy for hard times wrote that we require accountable institutions to protect people from shock .",
+      "Erik Wright in his book Can socialism work in 21st century advocated combining the strategies of taming , resisting and escaping capitalism to gradually expand democratic and egalitarian alternative .",
+      "Mamdani is the product of socialism , and a structure is bigger than a person . To say winning Mamdani is the revival of democratic socialism is nothing but Falsification.",
+      "MADANI,S SOCIALISM BY SOUMYA SHARMA"
+],
     "pdf": "",
-    "href": "mamdani-socialism/"
+    "href": "#article-6"
   }
 ];
