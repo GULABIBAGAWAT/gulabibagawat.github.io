@@ -3,8 +3,8 @@ const SECTIONS = [
     id: "Power",
     num: "01",
     symbol: "◈",
-    color: "#ffd600",
-    textColor: "#111111",
+    color: "#fff0b8",
+    textColor: "#2b1722",
     tagline: "Law, policy, geopolitics, and the machinery of the state.",
     intro: "Power is never neutral. From parliamentary debates, public policy, and welfare delivery to international relations and political economy, this section examines how states, markets, and institutions distribute authority—and how feminist analysis reveals who writes the rules and who pays the price."
   },
@@ -12,8 +12,8 @@ const SECTIONS = [
     id: "Society",
     num: "02",
     symbol: "✳",
-    color: "#e91e63",
-    textColor: "#ffffff",
+    color: "#f7c5d9",
+    textColor: "#2b1722",
     tagline: "Culture, caste, class, media, and everyday resistance.",
     intro: "Politics lives in our homes, screens, classrooms, and workplaces long before it reaches a ballot box. Here, we unpack Indian pop culture, cinema, literature, caste and class hierarchies, family structures, and grassroots movements to question the norms we are taught to take for granted."
   },
@@ -21,8 +21,8 @@ const SECTIONS = [
     id: "Bodies & Minds",
     num: "03",
     symbol: "◎",
-    color: "#10b981",
-    textColor: "#111111",
+    color: "#ccefe0",
+    textColor: "#173329",
     tagline: "Health, autonomy, sexuality, and the politics of care.",
     intro: "Our bodies and mental wellbeing are deeply political terrain. Curated with a commitment to sourced, accessible, and stigma-free reporting, this section explores reproductive justice, mental health, disability, sexuality, and unpaid care work—treating personal health as a matter of public accountability."
   },
