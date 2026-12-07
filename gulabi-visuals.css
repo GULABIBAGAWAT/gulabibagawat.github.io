@@ -50,3 +50,54 @@ footer,.site-footer{background:#240d1b!important;color:#fff!important}
 .brand-icon{width:64px!important;height:64px!important;border-radius:0!important;background:#46132e!important;flex:0 0 64px!important}
 .brand-icon img{width:100%!important;height:100%!important;object-fit:contain!important;background:#46132e!important}
 .brand>img{width:68px!important;height:68px!important;object-fit:contain!important;background:#46132e!important}
+.team-tier-label {
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin: 2rem 0 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid #111;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.team-card {
+  border: 2px solid #111;
+  background: #fffdf9;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.team-avatar img {
+  width: 88px;
+  height: 88px;
+  object-fit: cover;
+  object-position: center top;
+  border: 2px solid #111;
+}
+
+.role-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 0.25rem 0.55rem;
+  border: 1.5px solid #111;
+  margin-bottom: 0.4rem;
+}
+
+.badge-founder {
+  background: #ff2e7e;
+  color: #fff;
+}
+
+.badge-lead {
+  background: #ffd43b;
+  color: #111;
+}
