@@ -294,9 +294,25 @@ img { max-width: 100%; display: block; }
 
 .side-stories {
   border-left: 1.5px solid var(--ink);
-  padding-left: 26px;
+  padding: 18px 18px 18px 26px;
   display: flex;
   flex-direction: column;
+  background: linear-gradient(145deg, #fff0f5 0%, #fce4ec 100%);
+  border: 1px solid #efbfd0;
+  box-shadow: 5px 5px 0 rgba(70, 19, 46, 0.10);
+}
+.side-title {
+  border-bottom-color: #d98aa9;
+}
+.side-story {
+  padding: 18px 10px;
+  border-bottom: 1px solid #e8b7ca;
+  border-radius: 8px;
+  transition: background .2s ease, transform .2s ease;
+}
+.side-story:hover {
+  background: rgba(255,255,255,.62);
+  transform: translateX(3px);
 }
 .side-title {
   font: 700 10px var(--mono);
