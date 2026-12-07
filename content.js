@@ -121,7 +121,7 @@ const publications = [
     "author": "Soumya Sharma",
     "date": "7 December 2026",
     "readTime": "5 min read",
-    "image": "assets/gulabi/15-mamdani-capitalism-art.webp.png",
+    "image": "assets/gulabi/15-mamdani-capitalism-art.webp.png?v=6",
     "description": "Why one New York victory cannot explain the enduring structural appeal of democratic socialism",
     "body": [
       "“I can see the dawn of a better day for humanity,” wrote Eugene V. Debs. That line captures the historical optimism that runs through Zohran Mamdani’s political vision. His rise has brought renewed attention to democratic socialism in the United States, but the meaning of that moment is larger than the electoral success of one politician.",
