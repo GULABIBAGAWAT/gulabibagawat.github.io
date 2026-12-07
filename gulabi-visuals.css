@@ -45,3 +45,8 @@ footer,.site-footer{background:#240d1b!important;color:#fff!important}
 .gb-gallery-card:nth-child(3n+2) img{object-position:center 30%}
 @media(max-width:850px){.contributor-layout{grid-template-columns:1fr 1fr}.gb-gallery-track{grid-auto-columns:minmax(190px,42%)}}
 @media(max-width:580px){.contributor-layout{grid-template-columns:1fr}.contributor-card{align-items:flex-start}.contributor-photo{width:84px!important;height:84px!important;min-width:84px!important}.gb-gallery{padding:30px 0}.gb-gallery-inner{width:calc(100% - 28px)}.gb-gallery-track{grid-auto-columns:76%}.gb-gallery-card img{height:310px}.gb-gallery-head{align-items:center}.intro-mandala{width:110px!important;height:110px!important}}
+
+/* Full, uncropped uploaded brand artwork */
+.brand-icon{width:64px!important;height:64px!important;border-radius:0!important;background:#46132e!important;flex:0 0 64px!important}
+.brand-icon img{width:100%!important;height:100%!important;object-fit:contain!important;background:#46132e!important}
+.brand>img{width:68px!important;height:68px!important;object-fit:contain!important;background:#46132e!important}
