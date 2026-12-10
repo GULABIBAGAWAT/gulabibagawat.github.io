@@ -19,7 +19,7 @@ jobs:
         run: |
           mkdir -p _site
           cp -a *.html *.js *.css *.svg *.jpg *.jpeg assets _site/
-          cp CNAME .nojekyll _site/
+          cp CNAME .nojekyll robots.txt sitemap.xml _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

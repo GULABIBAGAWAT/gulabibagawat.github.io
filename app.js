@@ -16,9 +16,15 @@
     });
   }
 
+  // Helper: link to the article's own page when it has one, so search engines
+  // see the canonical URL instead of the article.html?id= template.
+  const articleUrl = p => (p.href && /\.html$/.test(p.href) && !/^article\.html/.test(p.href))
+    ? p.href
+    : `article.html?id=${encodeURIComponent(p.id)}`;
+
   // Helper: Article Card HTML
   function articleCard(p) {
-    const url = `article.html?id=${encodeURIComponent(p.id)}`;
+    const url = articleUrl(p);
     return `
       <a class="archive-card" href="${url}">
         <div>
@@ -40,7 +46,7 @@
   if (leadEl && items.length) {
     const lead = items[0];
     leadEl.innerHTML = `
-      <a class="lead" href="article.html?id=${encodeURIComponent(lead.id)}">
+      <a class="lead" href="${esc(articleUrl(lead))}">
         <div class="lead-image">
           <img src="${esc(lead.image)}" alt="${esc(lead.title)}" loading="eager">
         </div>
@@ -57,7 +63,7 @@
     const sideEl = document.getElementById("sideStories");
     if (sideEl) {
       sideEl.innerHTML = items.slice(1, 5).map(p => `
-        <a class="side-story" href="article.html?id=${encodeURIComponent(p.id)}">
+        <a class="side-story" href="${esc(articleUrl(p))}">
           <div>
             <div class="card-badges">
               <span class="badge" data-sec="${esc(p.section)}">${esc(p.section)}</span>
