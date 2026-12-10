@@ -97,7 +97,7 @@ const publications = [
     ],
     "pdf": "",
     "href": "article.html?id=original-bollywood-baddies"
-  }
+  },
   {
     "id": 1,
     "title": "A Woman’s Right to the City Should Not End at Sunset",
