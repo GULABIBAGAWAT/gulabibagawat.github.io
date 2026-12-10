@@ -122,7 +122,7 @@ const publications = [
       "Zeenat, Parveen, and Rekha didn't have hashtag campaigns or podcast panels to explain why they deserved respect. They just lived like free women in a room that wasn't built for them. Every time we look back at the gossip columns that tried to drag them through the mud, one thing becomes obvious: the “bad girl” label was never about their morals. It was about their refusal to behave. And by reclaiming their stories today, we aren't just defending three legends. We're calling out a playbook that still tries to punish women who dare to take up space."
     ],
     "pdf": "",
-    "href": "article.html?id=original-bollywood-baddies"
+    "href": "bollywood-baddies.html"
   },
 {
     "id": 2,
@@ -278,6 +278,6 @@ const publications = [
       "Delivering both clean rolls and democratic inclusion requires five steps: making temporary absence explicit in BLO verification rules; using SMS, online portals and local notices to reach mobile electors; making claims-and-objections accessible to distant workers; linking anonymised migration and voter-roll data; and continuing careful, transparent testing of domestic remote-voting safeguards."
     ],
     "pdf": "",
-    "href": ""
+    "href": "citizenship-on-the-move.html"
   }
 ]; 
