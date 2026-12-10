@@ -202,11 +202,17 @@
 
     if (p) {
       document.title = `${p.title} — Gulabi Bagawat`;
-      const bodyHtml = (p.body || []).map(block =>
-        /^## /.test(block)
+      const bodyHtml = (p.body || []).map(block => {
+        if (block && typeof block === "object" && block.type === "image") {
+          return `<figure class="reader-inline-figure" style="margin:38px auto;max-width:780px;text-align:center;">
+            <img src="${esc(block.src)}" alt="${esc(block.alt)}" loading="lazy" style="display:block;width:100%;height:auto;border:5px solid var(--white);box-shadow:8px 8px 0 var(--pink);">
+            ${block.caption ? `<figcaption style="font:italic 14px/1.5 var(--serif);color:var(--muted);margin-top:14px;">${esc(block.caption)}</figcaption>` : ""}
+          </figure>`;
+        }
+        return /^## /.test(block)
           ? `<h2>${esc(block.replace(/^## /, ""))}</h2>`
-          : `<p>${esc(block)}</p>`
-      ).join("");
+          : `<p>${esc(block)}</p>`;
+      }).join("");
 
       const tagsHtml = (p.tags || []).map(t => `<span class="format-pill">#${esc(t)}</span>`).join("");
       const pdfBtn = p.pdf

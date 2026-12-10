@@ -238,4 +238,46 @@ const publications = [
     "pdf": "",
     "href": ""
   }
-];
+  {
+    "id": "original-bollywood-baddies",
+    "title": "The Original Bollywood Baddies: How the 70s & 80s Tried to Break Three Women, and Failed",
+    "section": "Society",
+    "format": "Essay",
+    "tags": ["Bollywood", "Feminist History", "Zeenat Aman", "Parveen Babi", "Rekha", "Popular Culture"],
+    "region": "India",
+    "author": "Nitesh Kumar Yadav",
+    "date": "10 December 2026",
+    "readTime": "8 min read",
+    "image": "assets/gulabi/bollywood-baddies-cover.webp",
+    "description": "How Zeenat Aman, Parveen Babi and Rekha challenged the rules of 1970s and 80s Hindi cinema—and paid the price for refusing to shrink.",
+    "summary": "Before “main character energy” had a name, Zeenat Aman, Parveen Babi and Rekha were living it in real time. Their stories reveal how an industry turned women's independence into scandal, and vulnerability into spectacle.",
+    "body": [
+      "Before “main character energy” had a name, Zeenat Aman, Parveen Babi, and Rekha were living it in real time, and paying the price for refusing to shrink.",
+      "Back in the 1970s and 80s, Hindi cinema had a very simple rulebook for women. Either you were the sati-savitri, the weeping, self-sacrificing ideal who existed solely to uphold family honour, or you were the “vamp.” The vamp wore short skirts, drank, smoked, had a sexuality of her own, and conveniently got punished or killed off by the climax so the audience could go home feeling morally superior.",
+      "That was the deal. Stay small, stay quiet, or get written off as the villain.",
+      "Then Zeenat Aman, Parveen Babi, and Rekha walked onto the set and threw the rulebook out the window.",
+      "If you look at how feminist women operated back then, before social media gave anyone a megaphone or a vocabulary for “agency,” their rebellion wasn't quiet theory. It was loud, messy, and worn right on their sleeves. They smoked on screen, lived with men without a marriage certificate, walked away when a man expected them to play sidekick, and refused to apologize for wanting desire, money, or space. Naturally, the industry and its gossip rags panicked. When a woman refuses to be controlled, the easiest way to neutralize her is to rebrand her strength as a character flaw. So the tabloids got to work, slapping labels like “homewrecker,” “scandalous,” and “unstable” on all three of them.",
+      "Look at their stories without the tabloid filter, though, and the picture flips completely. They weren't “bad.” They were the original baddies: women who claimed their bodies, their careers, and their own messy truths long before Bollywood knew how to handle it.",
+      "## 1. Zeenat Aman: The Girl Who Refused to Play Shy",
+      "If anyone blew up the Bollywood heroine template overnight, it was Zeenat Aman. A Miss Asia Pacific winner who spent part of her childhood in Germany, she didn't walk into frames looking for permission. When she played Janice in Hare Rama Hare Krishna, puffing on a chillum with zero guilt, she didn't just play a character. She made the “Westernized woman” the main event. Until Zeenat, that look belonged exclusively to the bad girl. She took the trope, owned her sensuality, and turned it into the leading lady.",
+      {"type":"image","src":"assets/gulabi/zeenat-aman.webp","alt":"Zeenat Aman in a vintage-inspired Gulabi Bagawat portrait","caption":"Zeenat Aman: the woman who made the so-called Westernised heroine impossible to ignore."},
+      "Of course, Bollywood loved the glamour until it had to deal with the woman behind it. Zeenat's personal life became everyone's favourite punching bag, especially her secret marriage to Sanjay Khan, who was already married. In November 1979, reports emerged that Khan assaulted her at Mumbai's Taj Mahal Hotel while a room full of onlookers stood by and did nothing. The attack left her with a permanent eye injury.",
+      "Think about how twisted that moment was: a woman gets beaten in public, and the press treats her trauma like spicy gossip. Nobody came to rescue her, and the industry largely looked the other way. Yet Zeenat didn't disappear into the background. She walked out of abusive relationships, raised her two sons on her own, and kept her dignity intact while the rumour mills kept spinning. Decades later, she showed up on Instagram with the same cool detachment, calling out “loose gossip” and retelling her own life story on her own clock. No PR spin, no victim act. Just a woman finally holding the mic.",
+      "## 2. Parveen Babi: Too Real for an Industry That Only Wanted Her Glamour",
+      "Parveen Babi was the kind of cool that made conservative 1970s India deeply uncomfortable. In 1976, she became the first Bollywood star to land on the cover of Time magazine. That was a massive deal at a time when Indian cinema barely registered in Western pop culture. Off-screen, she didn't bother pretending to be a coy traditionalist. She lived openly with partners like Danny Denzongpa, Kabir Bedi, and Mahesh Bhatt, treating her personal life as hers to live, not society's to audit.",
+      {"type":"image","src":"assets/gulabi/parveen-babi.webp","alt":"Parveen Babi Time magazine cover inspired portrait","caption":"Parveen Babi on the cover of Time in 1976: a global image that could not contain her private life."},
+      "The clearest proof of how fiercely she guarded her independence came when Kabir Bedi wanted her to pack up and follow his career to Europe. Parveen flat-out said no. She told him she had her own pride and could never become “a man's tag.” Say that out loud in 2026 and people applaud; say that in the 1970s and men called you arrogant.",
+      "What happened next is the part Bollywood still doesn't like talking about. When Parveen began struggling with paranoid schizophrenia, the same industry that cashed in on her bold, bohemian image turned vicious. After she publicly accused Amitabh Bachchan of trying to harm her, nobody asked if she was okay or tried to get her appropriate care. It was much easier to laugh, slap the “crazy” label on her, and push her to the margins. Filmmakers including Mahesh Bhatt drew on her breakdown for films, turning private suffering into material for stories such as Arth.",
+      "Bollywood loved Parveen when she was rebellious and profitable. The second her rebellion came with real human vulnerability, they hung her out to dry.",
+      "## 3. Rekha: Silence as Armour",
+      "Nobody earned their icon status the hard way quite like Rekha. Early in her career, the industry mocked her relentlessly for her weight, her dark skin, and her South Indian roots. Most actors would have crumbled or begged for acceptance. Rekha went into the lab and engineered one of the sharpest reinventions Indian cinema has ever seen. She leaned into her sensuality without flinching, said yes to bold roles other actresses were too scared to touch, and walked into public events wearing sindoor without ever offering a single word of explanation to a scandalised public.",
+      {"type":"image","src":"assets/gulabi/rekha-silence-as-armour.webp","alt":"Rekha portrait with the words Silence as Armour","caption":"Rekha's reinvention and refusal to explain herself became a language of its own."},
+      "That silence drove the press wild. Rekha spent decades at the centre of Bollywood's biggest open secret, her alleged relationship with a married Amitabh Bachchan, while also facing scrutiny over her reported marriage to Vinod Mehra. When her husband Mukesh Aggarwal died by suicide, the tabloids attacked her with labels such as “witch” and “murderer.”",
+      "Any lesser person would have vanished under that kind of hate. Rekha didn't flinch. She refused to give the media the breakdown they were waiting for, turning her silence into armour. Decades later, the men who tried to define her, and the critics who tried to bury her, have faded into footnotes, while Rekha walks into a room and still owns every inch of it.",
+      "## Why Their Story Still Hits",
+      "Zeenat, Parveen, and Rekha didn't have hashtag campaigns or podcast panels to explain why they deserved respect. They just lived like free women in a room that wasn't built for them. Every time we look back at the gossip columns that tried to drag them through the mud, one thing becomes obvious: the “bad girl” label was never about their morals. It was about their refusal to behave. And by reclaiming their stories today, we aren't just defending three legends. We're calling out a playbook that still tries to punish women who dare to take up space."
+    ],
+    "pdf": "",
+    "href": "article.html?id=original-bollywood-baddies"
+  },
+]; 
