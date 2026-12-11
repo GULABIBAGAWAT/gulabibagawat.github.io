@@ -83,6 +83,55 @@ const publications = [
     "href": "women-and-the-city.html"
   },
 {
+    "id": "self-love-brought-to-you-by-patriarchy",
+    "title": "Self-Love, Brought to You by Patriarchy",
+    "section": "Bodies & Minds",
+    "format": "Essay",
+    "tags": [
+        "Body Image",
+        "Self-Objectification",
+        "Male Gaze",
+        "Beauty Industry",
+        "Colourism",
+        "Social Media"
+    ],
+    "region": "India",
+    "author": "Sahin Laskar",
+    "date": "11 December 2026",
+    "readTime": "3 min read",
+    "image": "assets/gulabi/self-love-patriarchy-cover.webp",
+    "description": "Love yourself, they said. Then sold us a hundred ways to improve. On self-objectification, body surveillance and why women are made to police their own bodies.",
+    "summary": "We are told to love ourselves while being shown a hundred ways to improve. When the gaze moves inside our heads, patriarchy no longer needs to announce its rules: women are expected to enforce them on themselves.",
+    "body": [
+        "Ever taken 20 photographs, disliked all of them, and somehow convinced yourself that you were the problem? Welcome to the exhausting business of being a woman: being perceived, even when nobody is looking.",
+        {
+            "type": "image",
+            "src": "assets/gulabi/self-love-perceived.webp",
+            "alt": "Illustration of a woman in a green off-shoulder dress beside the line: perceived, even when nobody is looking",
+            "caption": "Welcome to the exhausting business of being a woman: perceived, even when nobody is looking."
+        },
+        "Somewhere between being told to dress appropriately, maintain our weight, fix our skin and age gracefully, we learnt that our bodies were never entirely ours to exist in. They were always open to commentary, correction and public opinion. And perhaps the most disturbing part is that we eventually learnt to do it ourselves. Feminism has long questioned the male gaze — the way women are presented as objects of visual pleasure, particularly in media and popular culture. But what happens when that gaze moves inside our heads? When we no longer need someone else to scrutinise our bodies because we have become our own most persistent critics?",
+        "Psychologists Barbara Fredrickson and Tomi-Ann Roberts explored this through their 1997 Objectification Theory. They described how women can internalise an outsider's perspective of their bodies, a process known as self-objectification. In everyday language, it means becoming both the woman living the experience and the imaginary audience judging how she looks while living it.",
+        "This is where body surveillance enters the picture: the constant monitoring of one's appearance through an imagined external gaze. The beauty industry understands this insecurity remarkably well. There is always another product, trend or routine promising to fix something we never knew needed fixing.  There is always another insecurity waiting to be monetised. Too dark? Try this. Too much texture? Buy that. Ageing? Here is another miracle serum.",
+        "Social media adds another layer. Filters, carefully curated photographs and endless comparisons make appearance feel like something that is always up for review. Research has also found an association between social media use and self-objectification. The irony? We are constantly told to love ourselves while being shown a hundred different ways we could improve ourselves.",
+        {
+            "type": "image",
+            "src": "assets/gulabi/self-love-log-kya-kahenge.webp",
+            "alt": "Log kya kahenge? Painted scene of an older woman and a younger woman in sarees trading remarks about weight, complexion and comments",
+            "caption": "Log kya kahenge? In India, the policing often begins at home. Art: Veera Saree."
+        },
+        "In India, the policing often begins at home. A girl hears that she has become too dark, gained weight, dressed inappropriately or should be more careful about how she presents herself. These comments are frequently defended as concern. Don't get too dark. Don't wear that. What will people say? And there it is: the ever-present imaginary audience. Colourism, marriageability, caste, class and ideas of respectability all influence how women's bodies are perceived. A woman's appearance can become a family discussion, a matrimonial consideration or a matter of social reputation. People feel entitled to comment on a woman's body. Her weight is public information. Her complexion is open for discussion. Her clothes invite unsolicited opinions.",
+        "The problem is not simply that society judges women. It is that women are expected to anticipate that judgement and modify themselves accordingly. Patriarchy doesn't always need to announce its rules. Sometimes, it succeeds by making women enforce them on themselves.",
+        "Self-objectification is not just about disliking how we look. It can affect how we experience life. Think about avoiding photographs, feeling uncomfortable dancing or struggling to enjoy a beach holiday because you're too conscious of your body. The tragedy is not that women want to look beautiful. It is that they can become so preoccupied with how they appear that they forget to experience themselves. And perhaps we need to question why the solution is so often another instruction for women.",
+        "\"Love your body. Embrace your curves. Celebrate your imperfections. Be confident.\"",
+        "But why must women always find another way to work on their relationship with their appearance? Why is the responsibility to overcome beauty standards placed on the very people expected to live under them? We don't need another rule telling women how to feel about their bodies. We need to question why their bodies are treated as public property in the first place.",
+        "Perhaps reclaiming the female gaze begins with a simple shift: looking at ourselves without immediately wondering how someone else might look at us.",
+        "The goal is to stop living as though we owe the world a beautiful version of ourselves."
+    ],
+    "pdf": "",
+    "href": "self-love-patriarchy.html"
+},
+{
     "id": "original-bollywood-baddies",
     "title": "The Original Bollywood Baddies: How the 70s & 80s Tried to Break Three Women, and Failed",
     "section": "Society",
