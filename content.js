@@ -106,9 +106,9 @@ const publications = [
         "Ever taken 20 photographs, disliked all of them, and somehow convinced yourself that you were the problem? Welcome to the exhausting business of being a woman: being perceived, even when nobody is looking.",
         {
             "type": "image",
-            "src": "assets/gulabi/self-love-perceived.webp",
-            "alt": "Illustration of a woman in a green off-shoulder dress beside the line: perceived, even when nobody is looking",
-            "caption": "Welcome to the exhausting business of being a woman: perceived, even when nobody is looking."
+            "src": "assets/gulabi/self-love-patriarchy-cover.webp",
+            "alt": "Self-Love™ brought to you by Patriarchy: a woman smiling on a beach in a bikini, with the stamp No filter. No apology.",
+            "caption": "Love yourself, they said. Then sold us a hundred ways to improve."
         },
         "Somewhere between being told to dress appropriately, maintain our weight, fix our skin and age gracefully, we learnt that our bodies were never entirely ours to exist in. They were always open to commentary, correction and public opinion. And perhaps the most disturbing part is that we eventually learnt to do it ourselves. Feminism has long questioned the male gaze — the way women are presented as objects of visual pleasure, particularly in media and popular culture. But what happens when that gaze moves inside our heads? When we no longer need someone else to scrutinise our bodies because we have become our own most persistent critics?",
         "Psychologists Barbara Fredrickson and Tomi-Ann Roberts explored this through their 1997 Objectification Theory. They described how women can internalise an outsider's perspective of their bodies, a process known as self-objectification. In everyday language, it means becoming both the woman living the experience and the imaginary audience judging how she looks while living it.",
