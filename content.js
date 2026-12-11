@@ -99,7 +99,7 @@ const publications = [
     "author": "Sahin Laskar",
     "date": "11 December 2026",
     "readTime": "3 min read",
-    "image": "assets/gulabi/self-love-patriarchy-cover.webp",
+    "image": "assets/gulabi/self-love-patriarchy-header.webp",
     "description": "Love yourself, they said. Then sold us a hundred ways to improve. On self-objectification, body surveillance and why women are made to police their own bodies.",
     "summary": "We are told to love ourselves while being shown a hundred ways to improve. When the gaze moves inside our heads, patriarchy no longer needs to announce its rules: women are expected to enforce them on themselves.",
     "body": [
