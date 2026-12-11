@@ -90,11 +90,12 @@
                 <span style="font-size:20px;">${esc(s.symbol)}</span>
               </div>
               <h3>${esc(s.id)}</h3>
+              ${s.film ? `<span class="desk-film" lang="hi">${esc(s.film)}</span>` : ""}
               <p class="sec-tagline">${esc(s.tagline)}</p>
               <p class="sec-intro">${esc(s.intro)}</p>
             </div>
             <div class="sec-card-foot" style="border-color:${s.textColor === '#ffffff' ? 'rgba(255,255,255,0.3)' : 'rgba(17,17,17,0.25)'}">
-              <span>${count} ${count === 1 ? 'PIECE' : 'PIECES'} PUBLISHED</span>
+              <span>${count ? `${count} ${count === 1 ? 'PIECE' : 'PIECES'} PUBLISHED` : 'COMING SOON'}</span>
               <span>EXPLORE SECTION ↗</span>
             </div>
           </a>
@@ -135,14 +136,15 @@
               <span class="mono">${esc(s.num)} / DESK &amp; SECTION</span>
               <span style="font-size:24px;">${esc(s.symbol)}</span>
             </div>
-            <h2 style="font:700 clamp(28px,4vw,44px)/1.05 var(--display);margin:0 0 10px;letter-spacing:-0.03em;">${esc(s.id)}</h2>
+            <h2 style="font:700 clamp(28px,4vw,44px)/1.05 var(--display);margin:0 0 10px;letter-spacing:-0.03em;">${esc(s.id)} ${s.film ? `<span class="desk-film" lang="hi">${esc(s.film)}</span>` : ""}</h2>
             <p style="font:700 16px/1.4 var(--sans);margin:0 0 12px;">${esc(s.tagline)}</p>
             <p style="font-size:15.5px;line-height:1.65;max-width:75ch;margin:0;">${esc(s.intro)}</p>
+            ${s.writer ? `<p class="mono" style="margin:16px 0 0;">${esc(s.writer)}</p>` : ""}
           </div>
           <div class="archive-grid">
             ${secItems.length
               ? secItems.map(articleCard).join("")
-              : `<div class="empty">New dispatches for <strong>${esc(s.id)}</strong> are currently in editorial review. <a href="about.html#contribute" style="text-decoration:underline;color:var(--pink);">Pitch a piece for this desk ↗</a></div>`
+              : `<div class="empty">The first <strong>${esc(s.id)}</strong> stories are being edited right now. Got one for this desk? <a href="write-for-us.html" style="text-decoration:underline;color:var(--pink);">Pitch it ↗</a></div>`
             }
           </div>
         </section>
@@ -155,7 +157,10 @@
   if (archiveGrid && !leadEl) {
     let currentSection = "ALL";
     let currentFormat = "ALL";
-    let currentQuery = "";
+    const archiveParams = new URLSearchParams(window.location.search);
+    let currentQuery = archiveParams.get("q") || "";
+    const searchBox = document.getElementById("searchInput");
+    if (searchBox && currentQuery) searchBox.value = currentQuery;
 
     const renderArchive = () => {
       const q = currentQuery.trim().toLowerCase();
@@ -169,7 +174,7 @@
 
       archiveGrid.innerHTML = filtered.length
         ? filtered.map(articleCard).join("")
-        : `<div class="empty">No works match these filters. Try clearing your search or selecting "All".</div>`;
+        : `<div class="empty">Nothing here yet. Maybe you should write it? <a href="write-for-us.html" style="text-decoration:underline;color:var(--pink);">Pitch us ↗</a></div>`;
 
       const countEl = document.getElementById("resultCount");
       if (countEl) countEl.textContent = `${filtered.length} ${filtered.length === 1 ? 'WORK' : 'WORKS'} FOUND`;
