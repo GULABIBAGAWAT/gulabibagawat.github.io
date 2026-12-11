@@ -725,3 +725,16 @@ img { max-width: 100%; display: block; }
   .sections-grid, .archive-grid, .contributors-grid, .footer-grid { grid-template-columns: 1fr; }
   .search { width: 100%; }
 }
+
+/* 2026-12 copy rewrite: small additions only, layout unchanged */
+.brand-hi { font: 600 0.62em var(--sans); color: var(--pink); letter-spacing: 0; margin-left: 6px; white-space: nowrap; }
+.desk-film {
+  display: inline-block; vertical-align: middle;
+  font: 700 14px/1 var(--sans); letter-spacing: 0;
+  background: var(--ink); color: var(--yellow);
+  padding: 6px 10px; margin: 4px 0 8px; transform: rotate(-3deg);
+}
+h2 .desk-film { font-size: 16px; margin-left: 10px; }
+.avatar-initials { display: grid; place-items: center; background: var(--pink-soft); color: var(--pink-dark); font: 700 28px var(--display); }
+.glossary-example { font: italic 15px/1.5 var(--serif); color: var(--pink-dark); }
+@media (max-width: 620px) { .brand-hi { display: none; } }

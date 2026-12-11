@@ -5,8 +5,10 @@ const SECTIONS = [
     symbol: "◈",
     color: "#fff0b8",
     textColor: "#2b1722",
-    tagline: "Law, policy, geopolitics, and the machinery of the state.",
-    intro: "Power is never neutral. From parliamentary debates, public policy, and welfare delivery to international relations and political economy, this section examines how states, markets, and institutions distribute authority—and how feminist analysis reveals who writes the rules and who pays the price."
+    film: "कुर्सी किसकी?",
+    writer: "Desk writer: Soumya Sharma",
+    tagline: "Laws, elections, protests and who gets the chair.",
+    intro: "Power is never neutral. Somebody writes the rules, and somebody else pays for them. This desk follows the law, policy, elections, welfare schemes, protest and geopolitics, and asks what each of them means for women and for everyone pushed to the edges. We read the bill so you don't have to, then tell you why it matters."
   },
   {
     id: "Society",
@@ -14,8 +16,10 @@ const SECTIONS = [
     symbol: "✳",
     color: "#f7c5d9",
     textColor: "#2b1722",
-    tagline: "Culture, caste, class, media, and everyday resistance.",
-    intro: "Politics lives in our homes, screens, classrooms, and workplaces long before it reaches a ballot box. Here, we unpack Indian pop culture, cinema, literature, caste and class hierarchies, family structures, and grassroots movements to question the norms we are taught to take for granted."
+    film: "घर की बात",
+    writer: "Desk writers: Soumya Sharma & Nitesh Kumar Yadav",
+    tagline: "Cinema, caste, family, gossip and the rules nobody explains.",
+    intro: "Politics starts long before the ballot box, at home, in class, on screen and in the family group chat. Society takes on pop culture, Bollywood, music, caste and class, marriage, cities and work, and asks why things are \"just the way they are\". Expect film history, celebrity moments and viral trends, read closely."
   },
   {
     id: "Bodies & Minds",
@@ -23,8 +27,10 @@ const SECTIONS = [
     symbol: "◎",
     color: "#ccefe0",
     textColor: "#173329",
-    tagline: "Health, autonomy, sexuality, and the politics of care.",
-    intro: "Our bodies and mental wellbeing are deeply political terrain. Curated with a commitment to sourced, accessible, and stigma-free reporting, this section explores reproductive justice, mental health, disability, sexuality, and unpaid care work—treating personal health as a matter of public accountability."
+    film: "दिल, दिमाग़ और देह",
+    writer: "Section Editor: Sahin Laskar",
+    tagline: "Health, desire, body image and the mind under pressure.",
+    intro: "Whose body is it anyway? This desk looks at mental health, body image, periods, sexuality, reproductive rights, disability and care, without shame and without jargon. We take personal struggles seriously and ask what society has to do with them. Information here is never a replacement for a doctor or a therapist."
   },
   {
     id: "Rainbow",
@@ -32,8 +38,10 @@ const SECTIONS = [
     symbol: "◈",
     color: "#a855f7",
     textColor: "#ffffff",
-    tagline: "Queer lives, rights, and liberation beyond the binary.",
-    intro: "Moving past tokenism, Rainbow centers LGBTQIA+ histories, legal battles, healthcare access, and everyday lived realities across India. Written with queer voices and community-rooted care, this desk explores what it means to build a world beyond rigid gender and sexual binaries."
+    film: "सतरंगी",
+    writer: "Desk writer: Ayesha",
+    tagline: "Queer lives, love, law and joy.",
+    intro: "Rainbow is for LGBTQIA+ lives in India in all their colour: the court cases and the coming-out stories, the history that was hidden and the culture being made right now. Written with queer people, not just about them, and with as much room for joy as for struggle."
   },
   {
     id: "Many Indias",
@@ -41,8 +49,10 @@ const SECTIONS = [
     symbol: "▤",
     color: "#ff6b35",
     textColor: "#111111",
-    tagline: "Portraits and lived realities from every corner of the map.",
-    intro: "There is no single story of Indian womanhood. Many Indias brings together grounded portraits, oral histories, and regional reporting centering rural, Northeast, hill, Dalit, Bahujan, Adivasi, minority, and working-class women—told in their own words and with their full agency."
+    film: "हज़ार हिंदुस्तान",
+    writer: "Desk writer: Anand Yadav",
+    tagline: "Stories from every state, language and village.",
+    intro: "There is no single Indian woman. Many Indias brings portraits, oral histories and ground reports from small towns, villages, the hills and the Northeast, and from Dalit, Bahujan, Adivasi, minority and working-class communities. People tell their stories in their own words, with their consent, on their own terms."
   },
   {
     id: "Changemakers",
@@ -50,8 +60,10 @@ const SECTIONS = [
     symbol: "⌗",
     color: "#1d4ed8",
     textColor: "#ffffff",
-    tagline: "Feminist case studies of figures who shifted the needle.",
-    intro: "How do individuals challenge entrenched systems—and where do their efforts meet structural limits? Through critical, research-backed case studies of poets, diplomats, artists, activists, and digital creators, we examine the barriers they navigated, the collective labour behind them, and what their journeys teach us today."
+    film: "बदलाव वाली",
+    writer: "Desk writer: Khushboo",
+    tagline: "The people shifting things, and what it costs them.",
+    intro: "Activists, artists, creators, organisers and politicians who are changing the game. We don't write fan letters. Each case study looks at what they achieved, who helped them get there, and where the system pushed back. Know someone we should feature? Nominate them."
   }
 ];
 
@@ -242,7 +254,7 @@ const publications = [
 {
     "id": 4,
     "title": "A Name, a Shadow: Gender Apartheid and the Erasure of Women’s Personhood",
-    "section": "Many Indias",
+    "section": "Power",
     "format": "Essay",
     "tags": ["Gender Apartheid", "Personhood", "Afghanistan", "Feminist Theory"],
     "region": "South Asia",
