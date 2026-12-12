@@ -107,6 +107,89 @@ const publications = [
     "href": "women-and-the-city.html"
   },
 {
+    "id": "kamasutra-learn-to-blush-comic",
+    "title": "How Did the Land of the Kamasutra Learn to Blush?",
+    "section": "Bodies & Minds",
+    "format": "Explainer",
+    "tags": [
+        "Sex Education",
+        "Kamasutra",
+        "Khajuraho",
+        "Colonial Law",
+        "Shame",
+        "Comic Explainer"
+    ],
+    "region": "India",
+    "author": "Nitesh Kumar Yadav",
+    "date": "12 December 2026",
+    "readTime": "2 min read",
+    "image": "assets/gulabi/kamasutra-comic/00_banner.webp",
+    "description": "India once wrote desire into its texts and carved it into its temples. Today, it can’t say “sex” in a classroom. Who taught us the shame? A comic explainer.",
+    "summary": "A comic explainer: from the Kamasutra and Khajuraho to colonial obscenity law, a 2009 parliamentary panel and today's silent classrooms. How did a culture that wrote desire into its texts learn to blush?",
+    "body": [
+        "Content note: this comic discusses sex, masturbation and shame. It is non-explicit and informational, not medical advice.",
+        {
+            "type": "image",
+            "src": "assets/gulabi/kamasutra-comic/01_cinema.webp",
+            "alt": "A small-town cinema at night: a usher points schoolchildren away from a film poster marked A; inset, a fist slams down a censor's stamp.",
+            "caption": "In August 2023, OMG 2, a Hindi film arguing that schools must teach sex education, was certified “A”: adults only. The teenagers it was made for couldn’t legally watch it. Sex education is not mandatory in Indian schools. In a 2021 survey by the non-profit The Zero Period, 71% of over 2,000 respondents said they’d received none at school."
+        },
+        {
+            "type": "image",
+            "src": "assets/gulabi/kamasutra-comic/02_text.webp",
+            "alt": "An ancient lamplit courtyard: Vatsyayana writes on palm leaves while women play the veena, paint, read and arrange flowers.",
+            "caption": "Around the third century CE, in north India, Vatsyayana compiled the Kamasutra in Sanskrit: a treatise on kama, or pleasure, one of the aims of a good life alongside dharma and artha. It is not mainly a manual of positions. It covers courtship, marriage and 64 arts, from music to drawing. And against scholars who said women couldn’t grasp texts, Vatsyayana argued that women should study it too."
+        },
+        {
+            "type": "image",
+            "src": "assets/gulabi/kamasutra-comic/03_stone.webp",
+            "alt": "Meera, notebook in hand, looks up at the Khajuraho temples at dawn; inset, a carved stone frieze of dancers, a rider, a mother and child and an embracing couple.",
+            "caption": "Between roughly 950 and 1050 CE, the Chandela kings built the temples of Khajuraho, in today’s Madhya Pradesh. On their walls, gods, dancers, soldiers and lovers share the same stone. Only about a tenth of the carvings are erotic. Desire wasn’t hidden from the sacred; it was carved in as one part of a whole human life. UNESCO listed the site in 1986."
+        },
+        {
+            "type": "image",
+            "src": "assets/gulabi/kamasutra-comic/04_empire.webp",
+            "alt": "A colonial office in 1860s Calcutta: an official in a pith helmet seals a law ledger; inset, books passed out of a London print shop's back door at night.",
+            "caption": "In 1860, the Indian Penal Code, shaped by Thomas Macaulay, wrote Victorian morality into Indian law. Section 377 criminalised sex “against the order of nature”. In 1883, Richard Burton’s English Kamasutra was printed “for private circulation only”, by an invented Kama Shastra Society, to dodge Britain’s Obscene Publications Act. India’s classic was smut in London, and the empire’s laws outlived the empire."
+        },
+        {
+            "type": "image",
+            "src": "assets/gulabi/kamasutra-comic/05_whisper.webp",
+            "alt": "A small-town street at night: a young man hesitates outside a clinic while, across the road, a girl covers her mouth as two aunties whisper.",
+            "caption": "The shame also travelled through folk belief. Generations of young men were told that losing semen drains the body’s vitality, an anxiety psychiatrist N.N. Wig named “Dhat syndrome” in 1960. Clinicians describe guilt, fatigue and worry over “excessive” masturbation, and say education that semen loss is harmless often helps. For girls, there was usually no conversation at all, just a hush."
+        },
+        {
+            "type": "image",
+            "src": "assets/gulabi/kamasutra-comic/06_committee.webp",
+            "alt": "A parliamentary committee room seen from the gallery, petitions stacked on the table; inset, a school textbook chained shut with a padlock.",
+            "caption": "Independent India kept the silence. In 2007, as the Centre pushed an Adolescence Education Programme for schools, the chair of a Rajya Sabha committee reviewing it said 11 states opposed sex education. In 2009, that committee reported that there should be no sex education in schools, saying the country’s “social and cultural ethos” had no place for it."
+        },
+        {
+            "type": "image",
+            "src": "assets/gulabi/kamasutra-comic/07_verdict.webp",
+            "alt": "Split scene: Rani cheers with a raised fist outside the Supreme Court at sunrise; at night, a teenager lies under a blanket lit by a phone.",
+            "caption": "In 2018, the Supreme Court struck down Section 377 for consensual adult sex, holding that Victorian morality “must give way to constitutional morality”. The courtroom moved on. The classroom mostly hasn’t. With no lesson at school, the questions go to phones, friends and rumour."
+        },
+        {
+            "type": "image",
+            "src": "assets/gulabi/kamasutra-comic/08_coda.webp",
+            "alt": "Closing panel: Meera holds an open book up to a coral sun behind a temple spire.",
+            "caption": "The Kamasutra told women to study desire. Khajuraho carved it in stone. Somewhere between the temple and the textbook, India learned to call its own heritage “vulgar”. Who gains when a generation is taught to stay silent?"
+        },
+        "## Sources",
+        "Asia News Network, “Indian film flags importance of sex education, but kids not allowed to watch it” (2023), citing The Zero Period survey (2021).",
+        "Wendy Doniger, “Reading the Kamasutra: the strange & the familiar”, Daedalus (2007); Wendy Doniger, “4 Ways the Kama Sutra Is Surprisingly Feminist”, Bustle (2016).",
+        "UNESCO World Heritage Centre, Khajuraho Group of Monuments (No. 240).",
+        "Cove Collective, “Burton’s Kama Sutra” (on the 1883 Kama Shastra Society edition and the Obscene Publications Act of 1857).",
+        "Navtej Singh Johar v. Union of India (2018), Supreme Court of India.",
+        "Prakash et al., “Indian story on semen loss and related Dhat syndrome”, Indian Journal of Psychiatry (2014).",
+        "UNI/OneIndia, “11 states oppose sex education in schools: Venkaiah” (2007); Rajya Sabha Committee on Petitions, 135th Report (2009).",
+        "Written & illustrated by Nitesh Kumar Yadav. Illustrations made with AI assistance (Nano Banana)."
+    ],
+    "pdf": "",
+    "href": "kamasutra-comic.html"
+},
+{
     "id": "self-love-brought-to-you-by-patriarchy",
     "title": "Self-Love, Brought to You by Patriarchy",
     "section": "Bodies & Minds",
