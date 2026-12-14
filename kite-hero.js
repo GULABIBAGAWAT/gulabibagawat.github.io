@@ -48,11 +48,11 @@
   var v = document.querySelector('.kite-hero-art');
   if (!v || !window.matchMedia) return;
   var mq = window.matchMedia('(max-width: 620px)');
-  var files = { phone: 'assets/kite-banner/kite-banner-phone.mp4', wide: 'assets/kite-banner/kite-banner-desktop.mp4' };
+  var files = { phone: 'assets/kite-banner/kite-banner-phone.mp4?v=2', wide: 'assets/kite-banner/kite-banner-desktop.mp4?v=2' };
   function pick() {
     var want = mq.matches ? files.phone : files.wide;
     var now = v.currentSrc || v.getAttribute('src') || '';
-    if (now.slice(-want.length) === want) return;
+    if (now.indexOf(want.split('?')[0]) > -1) return;
     v.src = want;
     var p = v.play();
     if (p && p.catch) p.catch(function () {});
