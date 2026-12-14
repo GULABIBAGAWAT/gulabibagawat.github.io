@@ -1,4 +1,5 @@
-/* Kite banner hero (preview). Self-contained: only styles .kite-hero and its children. */
+/* Kite banner hero. Self-contained: only styles .kite-hero and its children. */
+@import url('https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:ital@0;1&display=swap');
 .kite-hero {
   position: relative;
   width: 100%;
@@ -40,14 +41,86 @@
 }
 .kite-hero-title span { color: var(--pink); }
 
+/* The line under the headline: words fade up one by one, the key words get a pink underline. */
+.kite-hero-line {
+  margin: 1.15vw 0 0;
+  min-height: 2.6em;
+  max-width: 27em;
+  font: italic 400 clamp(15px, 1.75vw, 27px)/1.28 var(--serif);
+  letter-spacing: 0.025em;
+  color: var(--pink-dark);
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+.kite-hero-line[lang="hi"] {
+  font-family: 'Tiro Devanagari Hindi', var(--serif);
+  font-size: clamp(14px, 1.6vw, 25px);
+  letter-spacing: 0.01em;
+}
+.kh-w {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(0.35em);
+  filter: blur(4px);
+  transition: opacity 0.7s ease, transform 0.8s cubic-bezier(0.2, 0.7, 0.2, 1), filter 0.7s ease;
+  transition-delay: calc(var(--i) * 110ms);
+}
+.kite-hero-line.is-in .kh-w { opacity: 1; transform: none; filter: none; }
+.kite-hero-line.is-out .kh-w {
+  opacity: 0;
+  transform: translateY(-0.25em);
+  filter: blur(3px);
+  transition-duration: 0.45s;
+  transition-delay: calc(var(--i) * 30ms);
+}
+.kh-key { position: relative; color: var(--pink); white-space: nowrap; }
+.kh-key::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0.1em;
+  bottom: 0.04em;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--pink);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.8s cubic-bezier(0.65, 0, 0.35, 1);
+}
+.kite-hero-line.is-marked .kh-key::after { transform: scaleX(1); }
+.kite-hero-line.is-out .kh-key::after { transform: scaleX(0); transform-origin: right center; transition-duration: 0.4s; }
+.kh-caret {
+  display: inline-block;
+  width: 2px;
+  height: 0.95em;
+  margin-left: 0.14em;
+  vertical-align: -0.12em;
+  background: var(--pink);
+  opacity: 0;
+}
+.kite-hero-line.is-marked .kh-caret { animation: kh-blink 1.05s steps(1) infinite; }
+.kite-hero-line.is-out .kh-caret,
+.kite-hero-line.is-still .kh-caret { animation: none; opacity: 0; }
+@keyframes kh-blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+.kite-hero-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
 @media (max-width: 620px) {
   .kite-hero { aspect-ratio: 720 / 838; }
   .kite-hero-copy { left: 6.5%; top: 6.5%; max-width: 88%; }
   .kite-hero-kicker { font-size: 10px; margin-bottom: 8px; }
   .kite-hero-title { font-size: clamp(30px, 10.4vw, 64px); }
+  .kite-hero-line { margin-top: 10px; max-width: 100%; font-size: clamp(16px, 4.6vw, 24px); }
+  .kite-hero-line[lang="hi"] { font-size: clamp(15px, 4.3vw, 22px); }
 }
 
 /* People who ask for less motion get the still picture only. */
 @media (prefers-reduced-motion: reduce) {
   .kite-hero-art { display: none; }
+  .kh-w, .kh-key::after { transition: none; }
 }
