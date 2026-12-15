@@ -117,11 +117,12 @@
 
 @media (max-width: 620px) {
   .kite-hero-line {
-    max-width: 92%;
-    margin-top: 13px;
-    padding-bottom: 7px;
-    font-size: clamp(18px, 5.2vw, 25px);
+    max-width: 100%;
+    margin-top: 12px;
+    padding-bottom: 6px;
+    font-size: clamp(14px, 4.3vw, 25px);
     line-height: 1.18;
+    white-space: nowrap;
   }
 }
 
