@@ -50,13 +50,15 @@
         <div class="lead-image">
           <img src="${esc(lead.image)}" alt="${esc(lead.title)}" loading="eager">
         </div>
-        <div class="card-badges">
-          <span class="badge" data-sec="${esc(lead.section)}">${esc(lead.section)}</span>
-          <span class="format-pill">${esc(lead.format || 'Essay')}</span>
+        <div class="lead-text">
+          <div class="card-badges">
+            <span class="badge" data-sec="${esc(lead.section)}">${esc(lead.section)}</span>
+            <span class="format-pill">${esc(lead.format || 'Essay')}</span>
+          </div>
+          <h1>${esc(lead.title)}</h1>
+          <p class="deck">${esc(lead.description)}</p>
+          <div class="meta">BY <strong>${esc(lead.author)}</strong> · ${esc(lead.date)} · ${esc(lead.readTime)}</div>
         </div>
-        <h1>${esc(lead.title)}</h1>
-        <p class="deck">${esc(lead.description)}</p>
-        <div class="meta">BY <strong>${esc(lead.author)}</strong> · ${esc(lead.date)} · ${esc(lead.readTime)}</div>
       </a>
     `;
 
