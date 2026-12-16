@@ -775,7 +775,7 @@ h2 .desk-film { font-size: 16px; margin-left: 10px; }
 .hero .lead .deck { color: rgba(255, 248, 240, .82); font-size: 18px; }
 .hero .lead .meta { color: #f3a9c7; }
 .hero .lead .meta strong { color: #fff8f0; }
-.hero .lead .format-pill { color: #fff8f0; border-color: rgba(255, 248, 240, .6); }
+.hero .lead .format-pill { background: transparent; color: #fff8f0; border-color: rgba(255, 248, 240, .6); }
 
 .hero .side-stories {
   background: none;
