@@ -78,7 +78,8 @@ const publications = [
     "author": "Soumya Sharma",
     "date": "25 October 2026",
     "readTime": "8 min read",
-    "image": "assets/gulabi/gulabi-bagawat-original-cover.jpg.jpeg",
+    "image": "assets/gulabi/opt/cover-story-1200.webp",
+    "srcset": "assets/gulabi/opt/cover-story-600.webp 600w, assets/gulabi/opt/cover-story-1200.webp 1200w",
     "description": "Gender, safety and the restrictions we have learned to call protection.",
     "summary": "When society responds to street harassment by policing women's curfews and clothing instead of fixing public infrastructure, 'protection' becomes a polite word for exclusion.",
     "body": [
@@ -123,7 +124,8 @@ const publications = [
     "author": "Soumya Sharma",
     "date": "16 December 2026",
     "readTime": "2 min read",
-    "image": "assets/gulabi/always-watched-cover.webp",
+    "image": "assets/gulabi/opt/always-watched-cover-960.webp",
+    "srcset": "assets/gulabi/opt/always-watched-cover-480.webp 480w, assets/gulabi/opt/always-watched-cover-960.webp 960w, assets/gulabi/always-watched-cover.webp 1600w",
     "description": "Foucault gave us the language of power, the panopticon and docile bodies. Read through Beauvoir, Orwell and El Saadawi, it describes the everyday life of an Indian woman almost too well.",
     "summary": "",
     "body": [
@@ -173,7 +175,8 @@ const publications = [
     "author": "Soumya Sharma",
     "date": "16 December 2026",
     "readTime": "2 min read",
-    "image": "assets/gulabi/big-fat-wedding-cover.webp",
+    "image": "assets/gulabi/opt/big-fat-wedding-cover-960.webp",
+    "srcset": "assets/gulabi/opt/big-fat-wedding-cover-480.webp 480w, assets/gulabi/opt/big-fat-wedding-cover-960.webp 960w, assets/gulabi/big-fat-wedding-cover.webp 1600w",
     "description": "Log kya kahenge has a price tag. From Veblen to the Dowry Prohibition Act, a look at who really pays for the Indian wedding.",
     "summary": "",
     "body": [
@@ -216,7 +219,8 @@ const publications = [
     "author": "Soumya Sharma",
     "date": "16 December 2026",
     "readTime": "2 min read",
-    "image": "assets/gulabi/demo-crazy-cover.webp",
+    "image": "assets/gulabi/opt/demo-crazy-cover-960.webp",
+    "srcset": "assets/gulabi/opt/demo-crazy-cover-480.webp 480w, assets/gulabi/opt/demo-crazy-cover-960.webp 960w, assets/gulabi/demo-crazy-cover.webp 1600w",
     "description": "Bigger houses, louder debates, and still no seat at the table for women. On delimitation, power and the poverty of constitutional imagination.",
     "summary": "",
     "body": [
@@ -531,7 +535,8 @@ const publications = [
     "author": "Soumya Sharma",
     "date": "7 December 2026",
     "readTime": "5 min read",
-    "image": "assets/gulabi/15-mamdani-capitalism-art.webp.png?v=6",
+    "image": "assets/gulabi/opt/mamdani-capitalism-art-1600.webp",
+    "srcset": "assets/gulabi/opt/mamdani-capitalism-art-800.webp 800w, assets/gulabi/opt/mamdani-capitalism-art-1600.webp 1600w",
     "description": "Why one New York victory cannot explain the enduring structural appeal of democratic socialism.",
     "summary": "A political-theory reading of Zohran Mamdani's New York campaign through Karl Polanyi, Jürgen Habermas, and Erik Olin Wright—showing why structural crises, not single personalities, sustain socialist movements.",
     "body": [

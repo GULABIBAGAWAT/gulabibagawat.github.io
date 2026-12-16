@@ -22,13 +22,16 @@
     ? p.href
     : `article.html?id=${encodeURIComponent(p.id)}`;
 
+  // Helper: srcset/sizes for entries that list lighter copies
+  const srcAttrs = (p, sizes) => p && p.srcset ? ` srcset="${esc(p.srcset)}" sizes="${sizes}"` : "";
+
   // Helper: Article Card HTML
   function articleCard(p) {
     const url = articleUrl(p);
     return `
       <a class="archive-card" href="${url}">
         <div>
-          <img src="${esc(p.image || 'assets/gulabi/01-brand-emblem.webp')}" alt="${esc(p.title)}" loading="lazy">
+          <img src="${esc(p.image || 'assets/gulabi/01-brand-emblem.webp')}"${srcAttrs(p, "(max-width: 760px) 100vw, 420px")} alt="${esc(p.title)}" loading="lazy" decoding="async">
           <div class="card-badges">
             <span class="badge" data-sec="${esc(p.section)}">${esc(p.section)}</span>
             <span class="format-pill">${esc(p.format || 'Article')}</span>
@@ -48,7 +51,7 @@
     leadEl.innerHTML = `
       <a class="lead" href="${esc(articleUrl(lead))}">
         <div class="lead-image">
-          <img src="${esc(lead.image)}" alt="${esc(lead.title)}" loading="eager">
+          <img src="${esc(lead.image)}"${srcAttrs(lead, "(max-width: 760px) 100vw, 600px")} alt="${esc(lead.title)}" loading="eager" fetchpriority="high">
         </div>
         <div class="lead-text">
           <div class="card-badges">
@@ -74,7 +77,7 @@
             <h2>${esc(p.title)}</h2>
             <p>${esc(p.description)}</p>
           </div>
-          <img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy">
+          <img src="${esc(p.image)}"${srcAttrs(p, "(max-width: 760px) 100vw, 600px")} alt="${esc(p.title)}" loading="lazy" decoding="async">
         </a>
       `).join("");
     }
