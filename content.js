@@ -108,6 +108,47 @@ const publications = [
     "href": "women-and-the-city.html"
   },
 {
+    "id": "mitti-politics-jal-jungle-zameen-zameer",
+    "title": "Jal, Jungle, Zameen, aur Zameer",
+    "section": "Power",
+    "format": "Essay",
+    "tags": [
+        "Adivasi Rights",
+        "Chhattisgarh",
+        "PESA",
+        "Forest Rights Act",
+        "Uniform Civil Code",
+        "Delimitation"
+    ],
+    "region": "Chhattisgarh",
+    "author": "Soumya Sharma",
+    "date": "18 December 2026",
+    "readTime": "2 min read",
+    "image": "assets/gulabi/opt/mitti-politics-cover-960.webp",
+    "srcset": "assets/gulabi/opt/mitti-politics-cover-480.webp 480w, assets/gulabi/opt/mitti-politics-cover-960.webp 960w, assets/gulabi/mitti-politics-cover.webp 1600w",
+    "description": "Chhattisgarh's Adivasis want rights, not just promises.",
+    "summary": "",
+    "body": [
+        "## Mitti Politics",
+        "The fight of jungle jal and zameen has now one more element which is zameer . When constitutional promises cannot be converted into actual realities citizens feel cheated. Sarva Adivasi Samaj agitation also describes the same. Vandalism in the Chhattisgarh assembly and the winter session adjourned.",
+        "In 2022 when the Congress government under Bhupesh Baghel introduced a reservation bill proposing 32% reservation for scheduled tribes in educational institutions and public employment the bill was unanimously passed by the legislature but lacked presidential assent creating uncertainty in minds of tribes.",
+        "## Panchayats (Extension to Scheduled Areas) Act, 1996",
+        "Indigenous tribes such as Gond, bison horn Maria , Baiga , Halba ,Korva, Kamar ,oraon,Kanwar.Safeguarding customs and tradition managing minor forest produce has also in hold. When will this indifference and apathy translates to tangible rights and action",
+        "## Forest Rights Act 2006",
+        "Recent protests cover  Hasdeo Arand: The battle over forests and coal is the debate around development and the Community Forest Rights controversy which undermines the gram Sabha’s authority. The land of Chhattisgarh is mineral-rich but the land is not only for encroachment and exploitation, excration of resources but it belongs to its people. Backlog in FRA.",
+        "The May 15, 2026 report by Down To Earth highlighted concerns about pending Forest Rights Act claims in Chhattisgarh, particularly in Bastar.",
+        "Intersectional marginalisation of tribal women raises critical question on visibility, and substantive equality.",
+        "## Concerns over UCC",
+        "The implementation can impact their unique customs and can be seen as an attempt to assimilate them into mainstream practices . Tribes have different practices which are not only cultural peculiarities but a social structure. Consternation of cultural homogenisation .",
+        "## “The Cartography of Exclusion.”",
+        "The redrawing of boundaries can lower the voices of indigenous people. The Delimitation bill which uses the 2011 census, has protesters fear that using the 2011 Census as the basis for delimitation could reduce their political representation. Abujhmarh, a forested and historically conflict-affected region, was not adequately covered in the 2011 Census.",
+        "The historical injustice is translating into modern ones so there is trepidation of erased Adivasi .",
+        "This struggles unfolding in Chhattisgarh also need equal visibility and sustained engagement."
+    ],
+    "pdf": "",
+    "href": "mitti-politics.html"
+},
+{
     "id": "always-watched-patriarchy-self-policing",
     "title": "Always Watched: How Patriarchy Teaches Women to Police Themselves",
     "section": "Society",
