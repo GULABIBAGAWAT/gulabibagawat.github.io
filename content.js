@@ -157,7 +157,7 @@ const publications = [
   },
 {
     "id": "azaadi-for-whom-left-conservatism",
-    "title": "Azaadi for Whom?",
+    "title": "Convenience Wali Azaadi",
     "section": "Power",
     "format": "Opinion",
     "tags": [
